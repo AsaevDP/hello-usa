@@ -1,0 +1,9 @@
+{
+  "name": "hello-usa",
+  "private": true,
+  "type": "module",
+  "description": "Hello USA — мини-приложение Telegram для изучения английского. Зависимостей нет, Node нужен только для автотестов.",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\""
+  }
+}

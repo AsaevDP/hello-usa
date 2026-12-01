@@ -1,0 +1,63 @@
+# Small talk и понимание на слух.
+# Формат: уровень | английское | перевод | пример | перевод примера
+
+A1 | Hi! | Привет! | Hi! I'm Anna. | Привет! Я Анна.
+A1 | How are you? | Как дела? | Hi, Tom! How are you? | Привет, Том! Как дела?
+A1 | I'm fine, thanks. | Хорошо, спасибо. | I'm fine, thanks. And you? | Хорошо, спасибо. А у тебя?
+A1 | Nice to meet you. | Приятно познакомиться. | I'm Alex. Nice to meet you. | Я Алекс. Приятно познакомиться.
+A1 | What's your name? | Как тебя зовут? | Hi! What's your name? | Привет! Как тебя зовут?
+A1 | My name is… | Меня зовут… | My name is Anna. | Меня зовут Анна.
+A1 | Where are you from? | Откуда ты? | Your accent is nice. Where are you from? | У тебя приятный акцент. Откуда ты?
+A1 | Excuse me | Извините (чтобы обратиться) | Excuse me, where is the restroom? | Извините, где туалет?
+A1 | I'm sorry | Простите, мне жаль | I'm sorry, I'm late. | Простите, я опоздал.
+A1 | Thank you so much | Большое спасибо | Thank you so much for your help! | Большое спасибо за помощь!
+A1 | You're welcome | Пожалуйста (в ответ на спасибо) | Thanks! — You're welcome! | Спасибо! — Пожалуйста!
+A1 | See you later | Увидимся, пока | I have to go. See you later! | Мне пора. Увидимся!
+A1 | Have a good day | Хорошего дня | Thanks! Have a good day! | Спасибо! Хорошего дня!
+A1 | neighbor | сосед | Our neighbor is very friendly. | Наш сосед очень дружелюбный.
+A1 | weekend | выходные | What are you doing this weekend? | Что делаешь на выходных?
+A2 | How's it going? | Как оно? Как жизнь? | Hey, Mike! How's it going? | Привет, Майк! Как жизнь?
+A2 | Not bad. | Неплохо. | How's it going? — Not bad. | Как жизнь? — Неплохо.
+A2 | What's up? | Что нового? Как дела? (неформально) | Hey! What's up? | Привет! Что нового?
+A2 | Not much. | Да ничего особенного. | What's up? — Not much. You? | Что нового? — Да ничего. А у тебя?
+A2 | What do you do? | Кем ты работаешь? | So, what do you do? — I'm a driver. | Так кем ты работаешь? — Я водитель.
+A2 | How long have you been here? | Как давно ты здесь? | How long have you been in the U.S.? | Как давно ты в США?
+A2 | We just moved here. | Мы только что сюда переехали. | We just moved here from Europe. | Мы только что переехали сюда из Европы.
+A2 | Could you say that again? | Не могли бы вы повторить? | Sorry, could you say that again? | Простите, не могли бы вы повторить?
+A2 | Could you speak more slowly? | Не могли бы вы говорить помедленнее? | My English isn't great. Could you speak more slowly? | У меня не очень хороший английский. Не могли бы вы говорить помедленнее?
+A2 | What does … mean? | Что значит …? | What does "awesome" mean? | Что значит «awesome»?
+A2 | How do you say … in English? | Как сказать … по-английски? | How do you say "сдача" in English? | Как сказать «сдача» по-английски?
+A2 | Sounds good. | Звучит неплохо / Договорились. | Let's meet at six. — Sounds good. | Давай встретимся в шесть. — Договорились.
+A2 | No worries. | Не беспокойся / Ничего страшного. | Sorry I'm late! — No worries. | Прости, я опоздал! — Ничего страшного.
+A2 | Take care! | Береги себя! Пока! | Bye, take care! | Пока, береги себя!
+A2 | awesome | потрясающе, круто | The party was awesome! | Вечеринка была потрясающей!
+A2 | the weather | погода | The weather is great today. | Сегодня отличная погода.
+A2 | Have a good one! | Всего хорошего! | Thanks, man. Have a good one! | Спасибо, друг. Всего хорошего!
+A2 | Long time no see! | Сто лет не виделись! | Hey, Lisa! Long time no see! | Привет, Лиза! Сто лет не виделись!
+B1 | I'm gonna… | Я собираюсь… (= going to, разговорное) | I'm gonna grab a coffee. | Я пойду возьму кофе.
+B1 | I wanna… | Я хочу… (= want to, разговорное) | I wanna go to the beach. | Я хочу на пляж.
+B1 | Kinda | Вроде, типа (= kind of) | I'm kinda tired. | Я как-то устал.
+B1 | You know what I mean? | Понимаешь, о чём я? | It's just different here, you know what I mean? | Тут просто всё иначе, понимаешь, о чём я?
+B1 | I'm not sure I follow. | Я не уверен, что понимаю мысль. | Sorry, I'm not sure I follow. | Извини, я не совсем понимаю.
+B1 | That makes sense. | Это логично / Понятно. | Oh, that makes sense now. | А, теперь понятно.
+B1 | to hang out | тусоваться, проводить время | Do you want to hang out this weekend? | Хочешь потусоваться на выходных?
+B1 | to catch up | поболтать, наверстать новости | Let's grab lunch and catch up. | Давай пообедаем и поболтаем.
+B1 | I'm into… | Я увлекаюсь… | I'm really into hiking. | Я очень увлекаюсь походами.
+B1 | What are you up to? | Чем занимаешься? Какие планы? | What are you up to tonight? | Какие планы на вечер?
+B1 | It's been a while. | Давненько не виделись. | Hey! It's been a while! How are you? | Привет! Давно не виделись! Как ты?
+B1 | No way! | Да ладно! Не может быть! | He got the job? No way! | Он получил эту работу? Да ладно!
+B1 | I'll keep that in mind. | Буду иметь в виду. | Thanks for the tip, I'll keep that in mind. | Спасибо за совет, буду иметь в виду.
+B1 | small talk | лёгкая болтовня | Americans love small talk. | Американцы любят лёгкую болтовню.
+B1 | to get used to | привыкнуть к | I'm still getting used to the food. | Я всё ещё привыкаю к местной еде.
+B2 | I couldn't agree more. | Полностью согласен. | This city is too expensive. — I couldn't agree more. | Этот город слишком дорогой. — Полностью согласен.
+B2 | That's a good point. | Хорошее замечание. | That's a good point, I didn't think about it. | Хорошее замечание, я об этом не подумал.
+B2 | to be honest | честно говоря | To be honest, I miss home. | Честно говоря, я скучаю по дому.
+B2 | It's up to you. | Решай сам. | Pizza or tacos? It's up to you. | Пицца или тако? Решай сам.
+B2 | I'm on the fence. | Я колеблюсь, не могу решить. | I'm on the fence about buying a car. | Я никак не решу, покупать ли машину.
+B2 | to run into someone | случайно встретить кого-то | I ran into my neighbor at the store. | Я случайно встретил соседа в магазине.
+B2 | out of the blue | ни с того ни с сего | He called me out of the blue. | Он позвонил мне ни с того ни с сего.
+B2 | to break the ice | растопить лёд, начать разговор | A joke can help break the ice. | Шутка может помочь растопить лёд.
+B2 | Small world! | Мир тесен! | You know Mike too? Small world! | Ты тоже знаешь Майка? Мир тесен!
+B2 | I didn't catch that. | Я не расслышал. | Sorry, I didn't catch that. | Простите, я не расслышал.
+B2 | to make it | успеть, прийти, добиться | Sorry, I can't make it tonight. | Извини, сегодня вечером не получится прийти.
+B2 | Fair enough. | Справедливо, резонно. | I'm too tired to go out. — Fair enough. | Я слишком устал, чтобы куда-то идти. — Справедливо.

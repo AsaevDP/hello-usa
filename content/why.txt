@@ -1,0 +1,321 @@
+# Карточки «Почему так?» — логика, которую носитель чувствует с детства.
+# == id | уровень | заголовок
+# key:  суть в одну строку
+# text: абзац объяснения (можно несколько)
+# ex:   English | пояснение
+# q: choose | фраза с ___ | правильный | неверный1;неверный2 | перевод
+# q: build  | English sentence | перевод (слова перемешиваются, нужно собрать)
+
+== articles | A1 | a или the
+key: a = «один какой-то», the = «тот самый»
+text: «a» выросло из слова «one» (один). Поэтому оно ставится только перед одной штукой, которую можно посчитать, и когда собеседник ещё не знает, о какой именно речь.
+text: «the» родственник слова «that» (тот). Его ставят, когда оба понимают, о чём речь: уже упоминали, она одна такая, или видно из ситуации. Число тут ни при чём: the dog, the dogs.
+text: Перед гласным звуком «a» превращается в «an», так проще произносить: an apple, an hour.
+ex: I saw a dog. | Какую-то собаку, ты её не знаешь
+ex: The dog was big. | Ту самую, о которой я сказал
+ex: Close the door, please. | Дверь тут одна, понятно какая
+q: choose | I need ___ apartment near my job. | an | a;the | Мне нужна (какая-нибудь) квартира рядом с работой.
+q: choose | Where is ___ bathroom? | the | a;an | Где тут ванная?
+q: choose | She has ___ car and a bike. | a | an;the | У неё есть машина и велосипед.
+q: choose | Can you open ___ window? It's hot. | the | a;an | Можешь открыть окно? Жарко.
+q: build | I need a new phone | Мне нужен новый телефон
+
+== to_be | A1 | am, is, are
+key: be = «быть, являться», в русском его просто пропускают
+text: По-русски говорим «я врач», «он дома». В английском без глагола нельзя: в каждом предложении должен быть глагол, и тут его роль играет be.
+text: С I всегда am, с he/she/it — is, со всеми остальными (you, we, they) — are. В речи их сокращают: I'm, he's, they're.
+ex: I am tired. = I'm tired. | Я устал (буквально «я есть уставший»)
+ex: She is a nurse. | Она медсестра
+ex: We are at home. | Мы дома
+q: choose | I ___ from Europe. | am | is;are | Я из Европы.
+q: choose | They ___ our neighbors. | are | is;am | Они наши соседи.
+q: choose | The store ___ closed. | is | are;am | Магазин закрыт.
+q: build | We are at home now | Мы сейчас дома
+
+== do_questions | A1 | Вопрос через do
+key: do — «помощник» для вопросов и «не» с обычными глаголами
+text: По-русски вопрос делаем интонацией: «Ты работаешь?». Английский так не умеет, ему нужен сигнал в начале: Do you work?
+text: Тот же помощник нужен для «не»: I don't know (не I not know). С he/she/it помощник становится does/doesn't, а сам глагол теряет окончание -s: Does he work?
+ex: Do you speak English? | Ты говоришь по-английски?
+ex: I don't understand. | Я не понимаю
+ex: Does she work here? | Она здесь работает?
+q: choose | ___ you have a minute? | Do | Does;Are | У тебя есть минутка?
+q: choose | He ___ like coffee. | doesn't | don't;isn't | Он не любит кофе.
+q: choose | ___ she live near here? | Does | Do;Is | Она живёт рядом?
+q: build | Do you live here | Ты здесь живёшь?
+
+== third_s | A1 | He works: откуда -s
+key: он/она/оно + обычный глагол = окончание -s
+text: В настоящем времени у глагола почти нет окончаний: I work, you work, we work. Единственное исключение — он, она, оно: he works, she lives, it costs.
+text: Это остаток старого окончания, носители добавляют его на автомате. Если пропустишь, тебя поймут, но ошибку услышат сразу.
+ex: She works at a hospital. | Она работает в больнице
+ex: It costs ten dollars. | Это стоит десять долларов
+ex: My boss lives downtown. | Мой начальник живёт в центре
+q: choose | My wife ___ English every day. | studies | study;studying | Моя жена занимается английским каждый день.
+q: choose | The bus ___ at 8. | leaves | leave;leaving | Автобус уходит в 8.
+q: choose | They ___ in Chicago. | live | lives;living | Они живут в Чикаго.
+q: build | He works from home | Он работает из дома
+
+== there_is | A1 | There is: «есть, имеется»
+key: there is / there are = «тут есть, имеется»
+text: Чтобы сказать, что что-то где-то есть, американец начинает с There is (одна вещь) или There are (несколько). Буквально «там есть», но «там» не переводится.
+text: Важное сообщают в конце фразы, поэтому место идёт после предмета: There is a store near my house.
+ex: There is an ATM inside. | Внутри есть банкомат
+ex: There are two bedrooms. | Есть две спальни
+ex: Is there a pharmacy nearby? | Рядом есть аптека?
+q: choose | ___ a gas station near here? | Is there | There is;Are there | Здесь рядом есть заправка?
+q: choose | There ___ three people in line. | are | is;am | В очереди три человека.
+q: choose | There ___ a problem with my card. | is | are;be | С моей картой проблема.
+q: build | There is a park near our house | Возле нашего дома есть парк
+
+== can | A1 | Can: могу, умею, можно
+key: can + глагол без to: I can help
+text: Can одно на всех, без -s и без do: she can, can you…?, I can't. После него сразу глагол, без to.
+text: В вопросе Can I…? это вежливое «можно мне?», а Can you…? — «можешь (мне помочь)?». Ещё вежливее Could you…?
+ex: Can I pay by card? | Можно оплатить картой?
+ex: I can't hear you. | Я тебя не слышу
+ex: She can speak Spanish. | Она умеет говорить по-испански
+q: choose | Can you ___ me? | help | to help;helps | Можешь мне помочь?
+q: choose | She ___ drive. | can't | don't can;not can | Она не умеет водить.
+q: choose | ___ I sit here? | Can | Do;Am | Можно мне здесь сесть?
+q: build | Can I have the check | Можно мне счёт?
+
+== no_article | A2 | Когда артикля нет вообще
+key: говоришь «вообще» о многих или о веществе — без артикля
+text: «I like dogs» = собак вообще, как вид. «I like the dogs» = вот этих конкретных собак.
+text: С тем, что не считают штуками (water, money, coffee, music, advice), «a» не ставится: нельзя «a money», ведь «один денег» не бывает. Нужен «немного»: some money.
+ex: I like dogs. | Собак вообще
+ex: Money isn't everything. | Деньги (вообще) не главное
+ex: I need some advice. | Мне нужен совет (advice не считается штуками)
+q: choose | I drink ___ coffee every morning. | — (без артикля) | a;an | Я пью кофе каждое утро.
+q: choose | Can you give me ___ advice? | some | a;an | Можешь дать мне совет?
+q: choose | ___ people here are friendly. | — (без артикля) | A;An | Люди здесь дружелюбные.
+q: build | Kids love ice cream | Дети любят мороженое
+
+== continuous | A2 | I work или I'm working
+key: -ing = «прямо сейчас, в процессе»
+text: I work — это факт, привычка: «я работаю (вообще, обычно)». I'm working — картинка «прямо сейчас, в процессе».
+text: Американцы часто используют -ing и для планов, которые уже решены: I'm working tomorrow = «завтра я работаю (уже договорился)».
+ex: I work at a bank. | Это моя работа вообще
+ex: I'm working right now. Call me later. | Прямо сейчас занят
+ex: We're moving next month. | Уже решено и запланировано
+q: choose | Shh! The baby ___. | is sleeping | sleeps;sleep | Тише! Ребёнок спит (прямо сейчас).
+q: choose | She ___ to the gym every day. | goes | is going;going | Она ходит в спортзал каждый день.
+q: choose | What ___ you doing tonight? | are | do;is | Что делаешь сегодня вечером?
+q: build | I'm looking for an apartment | Я (сейчас) ищу квартиру
+
+== past_simple | A2 | Прошлое и did
+key: прошлое = -ed (или особая форма), а в вопросах did
+text: Обычные глаголы получают -ed: work → worked. У самых частых своя форма, их просто запоминают: go → went, get → got, have → had, buy → bought.
+text: Для вопроса и «не» выходит помощник did, а глагол возвращается в начальную форму: Did you go? I didn't go. Прошлое уже показал did, второй раз его не повторяют.
+ex: We moved here last year. | Мы переехали сюда в прошлом году
+ex: I went to the bank yesterday. | Я ходил в банк вчера
+ex: Did you get my message? | Ты получил моё сообщение?
+q: choose | Did you ___ the email? | see | saw;seen | Ты видел письмо?
+q: choose | I ___ a new car last week. | bought | buyed;buy | Я купил новую машину на прошлой неделе.
+q: choose | She ___ call me back. | didn't | doesn't;not | Она мне не перезвонила.
+q: build | We didn't have time | У нас не было времени
+
+== in_on_at | A2 | in, on, at: коробка, поверхность, точка
+key: in — внутри, on — на поверхности, at — точка на карте или на часах
+text: Представь картинку. in — внутри чего-то: in the car, in Chicago, in July (внутри месяца). on — на поверхности или на линии: on the table, on Main Street, on Monday (день как «плитка» в календаре). at — точка: at home, at the bank, at 5 p.m.
+text: Чем «шире» вещь, тем шире предлог: at 5 → on Monday → in July → in 2027.
+ex: The meeting is at 3 on Friday. | Точка на часах, день-плитка
+ex: We live in Texas. | Внутри штата
+ex: I'm at the store. | Точка на карте
+q: choose | See you ___ Monday! | on | in;at | Увидимся в понедельник!
+q: choose | My birthday is ___ May. | in | on;at | Мой день рождения в мае.
+q: choose | I'm ___ work right now. | at | in;on | Я сейчас на работе.
+q: build | The keys are on the table | Ключи на столе
+
+== get | A2 | Get: самый ленивый глагол
+key: get = «получить / стать / добраться», смысл даёт то, что после
+text: Американцы используют get вместо десятка глаголов. get + вещь = получить (get a job). get + прилагательное = стать (get tired, get married). get + место = добраться (get home).
+text: «I get it» = «я понял (уловил)». Если не знаешь, какой глагол взять, get часто подойдёт.
+ex: I got a job! | Я получил работу!
+ex: It's getting cold. | Становится холодно
+ex: How do I get to the station? | Как добраться до станции?
+q: choose | What time do you ___ home? | get | go;take | Во сколько ты добираешься домой?
+q: choose | They ___ married last year. | got | get;getting | Они поженились в прошлом году.
+q: choose | Can I ___ a coffee, please? | get | got;take to | Можно мне кофе?
+q: build | I get it now | Теперь я понял
+
+== polite | A2 | Вежливо по-американски
+key: в США просьба звучит как вопрос: Could you…? Can I get…? I'd like…
+text: Прямое «Give me a coffee» по-английски звучит грубо, хотя по-русски «Дайте кофе» нормально. Американцы смягчают просьбу вопросом.
+text: Самые нужные формулы: Can I get…? (заказ), Could you…? (просьба), I'd like… (= I would like, «я бы хотел»). Плюс please и thank you почти в каждой фразе.
+ex: Can I get a large coffee, please? | Вместо «Дайте большой кофе»
+ex: Could you help me with this? | Не могли бы вы помочь?
+ex: I'd like to open an account. | Я бы хотел открыть счёт
+q: choose | ___ you repeat that, please? | Could | Do;Are | Не могли бы вы повторить?
+q: choose | I'd ___ a table for two. | like | want to;liking | Я бы хотел столик на двоих.
+q: choose | Can I ___ the check, please? | get | to get;getting | Можно счёт, пожалуйста?
+q: build | Could you speak more slowly | Не могли бы вы говорить помедленнее?
+
+== future | A2 | will или going to
+key: going to = уже решил; will = решаю прямо сейчас или обещаю
+text: I'm going to buy a car — план, о нём думал раньше. Phone rings — I'll get it! — решение в момент речи.
+text: В живой речи going to звучит как gonna: I'm gonna call him. Пишут так только в переписке, а в речи слышишь постоянно.
+ex: We're going to move in June. | План, уже решили
+ex: I'll call you back. | Обещание в моменте
+ex: It's gonna rain. | = going to, разговорное
+q: choose | The phone is ringing. — I ___ get it! | 'll | am going to;going | Телефон звонит. — Я возьму!
+q: choose | We ___ to visit Florida next summer. | are going | will;going | Следующим летом мы собираемся во Флориду.
+q: choose | Don't worry, I ___ help you. | will | am going;going | Не волнуйся, я помогу.
+q: build | I'm going to look for a job | Я собираюсь искать работу
+
+== some_any | A2 | some и any
+key: some — «немного, есть», any — в вопросах и с «не»
+text: В утверждении берут some: I need some help. В вопросе и с «не» обычно any: Do you have any questions? I don't have any money.
+text: Исключение — вежливое предложение или просьба, там остаётся some: Would you like some water? Ты ждёшь ответа «да».
+ex: We need some milk. | Нам нужно молоко
+ex: Do you have any questions? | У вас есть вопросы?
+ex: I don't have any cash. | У меня совсем нет наличных
+q: choose | Is there ___ milk in the fridge? | any | some;a | В холодильнике есть молоко?
+q: choose | I'd like ___ water, please. | some | any;a | Я бы хотел воды, пожалуйста.
+q: choose | We don't have ___ kids. | any | some;a | У нас нет детей.
+q: build | I need some help | Мне нужна помощь
+
+== compare | A2 | Сравнение: cheaper, more expensive
+key: короткое слово + -er; длинное — more + слово; и всегда than
+text: Короткие слова получают -er: cheap → cheaper, big → bigger. Длинным добавляют more: more expensive, more comfortable. Самый: the cheapest, the most expensive.
+text: «Чем» — всегда than (не then!): cheaper than in New York. Исключения запомнить: good → better → the best, bad → worse → the worst.
+ex: Texas is cheaper than California. | Техас дешевле Калифорнии
+ex: This apartment is more expensive. | Эта квартира дороже
+ex: It's the best pizza in town. | Это лучшая пицца в городе
+q: choose | This car is ___ than that one. | bigger | more big;biggest | Эта машина больше той.
+q: choose | Rent here is ___ expensive. | more | most;-er | Аренда здесь дороже.
+q: choose | My English is ___ than last year. | better | gooder;more good | Мой английский лучше, чем в прошлом году.
+q: build | It's cheaper than in New York | Это дешевле, чем в Нью-Йорке
+
+== perfect | B1 | Have been: прошлое, которое ещё «живо»
+key: have + 3-я форма = связь прошлого с «сейчас»
+text: В русском одно прошедшее время, в английском два. Past simple (I lived) — закрытое прошлое с понятным «когда». Present perfect (I have lived) — опыт или период, который тянется до сегодня.
+text: Главная ловушка: «Я живу здесь два года» по-английски будет I have lived here for two years, а не I live. Если ситуация началась в прошлом и длится, нужен perfect.
+ex: I have lived here for two years. | И до сих пор живу
+ex: Have you ever been to Las Vegas? | Опыт за всю жизнь
+ex: I've just finished. | Только что, результат сейчас
+q: choose | We ___ here since March. | have lived | live;lived | Мы живём здесь с марта.
+q: choose | ___ you ever tried tacos? | Have | Did;Do | Ты когда-нибудь пробовал тако?
+q: choose | I ___ him yesterday. | saw | have seen;see | Я видел его вчера.
+q: build | How long have you been here | Как давно ты здесь?
+
+== phrasal | B1 | Фразовые глаголы: глагол + маленькое слово
+key: маленькое слово (up, out, off, in) меняет смысл глагола
+text: Американцы говорят не «I will extinguish the light», а «turn off the light». Фразовые глаголы — основа живой речи, их проще запоминать как отдельные слова.
+text: Подсказка: up часто значит «до конца» или «вверх» (fill up, clean up), out — «наружу, полностью» (figure out, run out), off — «отключение, отделение» (turn off, take off).
+ex: Fill out this form. | Заполни бланк (до конца)
+ex: We ran out of milk. | У нас закончилось молоко
+ex: I'll pick you up at six. | Я заберу тебя в шесть
+q: choose | Can you turn ___ the TV? | off | out;up | Можешь выключить телевизор?
+q: choose | I'm trying to figure ___ the bus schedule. | out | up;off | Я пытаюсь разобраться в расписании автобусов.
+q: choose | Please fill ___ the application. | out | off;on | Пожалуйста, заполните заявление.
+q: build | We need to clean up | Нам нужно прибраться
+
+== gonna | B1 | Как говорят на самом деле: gonna, wanna, gotta
+key: в быстрой речи слова «слипаются» — это норма, а не сленг
+text: Учебник учит going to, want to, have got to, а на улице слышишь gonna, wanna, gotta. Это то же самое, просто быстро сказано. Даже президенты так говорят.
+text: Ещё частые: kinda (kind of), lemme (let me), gimme (give me), dunno (don't know), whatcha (what are you). Говорить так самому не обязательно, но понимать на слух нужно.
+ex: I'm gonna be late. | = I'm going to be late
+ex: You wanna grab lunch? | = Do you want to grab lunch?
+ex: I gotta go. | = I have got to go, мне пора
+q: choose | "I dunno" means: I ___ know. | don't | do;can | «I dunno» = я не знаю.
+q: choose | "Lemme see" means: ___ me see. | Let | Give;Make | «Lemme see» = дай посмотреть.
+q: choose | "Gotta go!" means: I've ___ to go. | got | gone;get | «Gotta go!» = мне пора!
+q: build | I'm going to grab a coffee | Я пойду возьму кофе (= I'm gonna grab a coffee)
+
+== used_to | B1 | Used to: «раньше, а теперь нет»
+key: used to + глагол = раньше было, сейчас не так
+text: I used to live in Europe — раньше жил в Европе, теперь нет. Одной фразой передаётся «раньше… а теперь иначе».
+text: Не путай с be used to + -ing = «привык»: I'm used to driving here (я привык тут водить). И get used to = «привыкаю».
+ex: I used to work as a teacher. | Раньше работал учителем
+ex: We didn't use to drive much. | Раньше мы мало ездили
+ex: I'm getting used to the food. | Привыкаю к еде
+q: choose | I ___ smoke, but I quit. | used to | use to;am used to | Раньше я курил, но бросил.
+q: choose | She's not used to ___ on the right. | driving | drive;drove | Она не привыкла ездить по правой стороне.
+q: choose | Did you ___ to live in a big city? | use | used;using | Ты раньше жил в большом городе?
+q: build | We used to live in Europe | Раньше мы жили в Европе
+
+== make_do | B1 | make или do
+key: make — создать что-то новое; do — выполнить действие, работу
+text: make — на выходе появляется результат: make dinner, make a mistake, make money, make an appointment. do — занятие, работа, обязанность: do homework, do the dishes, do business, do your best.
+text: Часть сочетаний просто запоминают как готовые блоки, так их и учат носители.
+ex: I'll make dinner tonight. | Появится ужин
+ex: Can you do me a favor? | Выполнить действие
+ex: I need to make an appointment. | Записаться (создать запись)
+q: choose | Sorry, I ___ a mistake. | made | did;do | Извини, я ошибся.
+q: choose | Who's going to ___ the dishes? | do | make;made | Кто будет мыть посуду?
+q: choose | We need to ___ more money. | make | do;get to | Нам нужно больше зарабатывать.
+q: build | Can you do me a favor | Можешь сделать мне одолжение?
+
+== if_will | B1 | If + будущее
+key: после if — настоящее время, даже про будущее
+text: По-русски «Если ты придёшь завтра» — будущее. По-английски после if ставят настоящее: If you come tomorrow, I'll show you. Будущее (will) идёт только во вторую часть.
+text: Логика носителя: if уже говорит «в будущем, при условии», второй раз will не нужен.
+ex: If you need help, call me. | Если понадобится помощь, звони
+ex: If it rains, we'll stay home. | Если будет дождь, останемся дома
+ex: I'll call you when I get home. | Когда приду (тоже без will)
+q: choose | If you ___ late, call me. | are | will be;be | Если будешь опаздывать, позвони.
+q: choose | If they hire me, I ___ start on Monday. | will | am;would | Если меня наймут, я начну в понедельник.
+q: choose | Text me when you ___ there. | get | will get;got | Напиши, когда доберёшься.
+q: build | If you need anything just call me | Если что-то понадобится, просто позвони
+
+== for_since | B1 | for и since
+key: for — сколько длится; since — с какого момента
+text: for + отрезок: for two years, for an hour. since + точка начала: since 2025, since March, since Monday.
+text: Обычно идут вместе с perfect: I've worked here for three months / since March.
+ex: I've been here for two weeks. | Две недели (отрезок)
+ex: She has worked here since May. | С мая (точка)
+ex: We waited for an hour. | Целый час
+q: choose | I've known him ___ 2020. | since | for;from | Я знаю его с 2020 года.
+q: choose | We've lived here ___ six months. | for | since;during | Мы живём здесь полгода.
+q: choose | She's been sick ___ Monday. | since | for;from | Она болеет с понедельника.
+q: build | I have worked here for a year | Я работаю здесь год
+
+== tags | B2 | Вопросы-хвостики: isn't it?
+key: короткий «хвостик» в конце = «правда же?», зовёт ответить
+text: Beautiful day, isn't it? — это не вопрос, а приглашение к small talk. Хвостик зеркалит глагол: is → isn't it, don't → do you, can → can't you.
+text: Если в начале «да», в хвостике «нет», и наоборот: You're new here, aren't you? You don't have a car, do you?
+ex: It's hot today, isn't it? | Жарко сегодня, правда?
+ex: You work with Mike, don't you? | Ты ведь работаешь с Майком?
+ex: She can't come, can she? | Она ведь не сможет прийти?
+q: choose | You're from Europe, ___? | aren't you | are you;isn't it | Вы ведь из Европы?
+q: choose | They live upstairs, ___? | don't they | do they;aren't they | Они ведь живут наверху?
+q: choose | It wasn't expensive, ___? | was it | wasn't it;is it | Это ведь было недорого?
+q: build | It's a nice day isn't it | Хороший день, правда?
+
+== indirect | B2 | Вежливый вопрос: Do you know where…?
+key: в вежливом вопросе порядок слов как в обычной фразе
+text: Прямой вопрос: Where is the bank? Вежливо: Do you know where the bank is? Порядок после where становится обычным (the bank is), а do/does/did исчезает.
+text: Так звучит гораздо мягче, особенно с незнакомыми: Could you tell me what time it opens?
+ex: Do you know where the restroom is? | А не where is the restroom
+ex: Could you tell me how much it costs? | А не how much does it cost
+ex: I'm not sure what he said. | А не what did he say
+q: choose | Do you know where ___? | the DMV is | is the DMV;does the DMV | Вы не знаете, где DMV?
+q: choose | Could you tell me what time ___? | it opens | does it open;opens it | Не подскажете, во сколько открывается?
+q: choose | I wonder how much ___. | it costs | does it cost;costs it | Интересно, сколько это стоит.
+q: build | Do you know where the station is | Вы не знаете, где станция?
+
+== would | B2 | If I were…: мечты и «если бы»
+key: if + прошедшее, would + глагол = «если бы… то бы»
+text: Для нереального или маловероятного: If I had more money, I would buy a house. Прошедшее время здесь значит не «прошлое», а «нереально, далеко от правды».
+text: С be говорят were для всех: If I were you… = «на твоём месте…». Это самый частый совет в американской речи.
+ex: If I were you, I'd take the job. | На твоём месте я бы согласился
+ex: If we had a car, we'd go to the lake. | Если бы была машина, поехали бы на озеро
+ex: What would you do? | Что бы ты сделал?
+q: choose | If I ___ you, I'd call the landlord. | were | am;will be | На твоём месте я бы позвонил арендодателю.
+q: choose | If I had time, I ___ learn to surf. | would | will;am | Если бы у меня было время, я бы научился сёрфингу.
+q: choose | What would you do if you ___ the lottery? | won | win;will win | Что бы ты сделал, если бы выиграл в лотерею?
+q: build | If I were you I would wait | На твоём месте я бы подождал
+
+== passive | B2 | Пассив в документах: must be signed
+key: be + 3-я форма = «делается кем-то», важно действие, а не кто
+text: В документах и объявлениях пассив повсюду: The form must be signed. Rent is due on the 1st. Кто именно подписывает или требует — неважно или и так ясно.
+text: Узнать легко: is/are/was/be + форма на -ed или 3-я форма (signed, paid, done, sent).
+ex: The document must be notarized. | Документ должен быть заверен
+ex: Your card was sent yesterday. | Карта была отправлена вчера
+ex: Pets are not allowed. | Животные не допускаются
+q: choose | The form must be ___ by Friday. | signed | sign;signing | Бланк должен быть подписан до пятницы.
+q: choose | Rent ___ due on the first. | is | does;has | Аренду нужно платить первого числа.
+q: choose | My application was ___. | approved | approve;approving | Моё заявление одобрили.
+q: build | Smoking is not allowed here | Здесь не курят (запрещено)

@@ -1,0 +1,63 @@
+# Работа и собеседования.
+# Формат: уровень | английское | перевод | пример | перевод примера
+
+A1 | job | работа (должность) | I'm looking for a job. | Я ищу работу.
+A1 | boss | начальник | My boss is very nice. | Мой начальник очень приятный.
+A1 | coworker | коллега | My coworkers are friendly. | Мои коллеги дружелюбные.
+A1 | to work | работать | I work from nine to five. | Я работаю с девяти до пяти.
+A1 | hour | час | I work eight hours a day. | Я работаю восемь часов в день.
+A1 | salary | зарплата (годовая) | What's the salary? | Какая зарплата?
+A1 | full-time | полный рабочий день | Is this a full-time job? | Это работа на полный день?
+A1 | part-time | частичная занятость | She works part-time. | Она работает неполный день.
+A1 | driver | водитель | He works as a truck driver. | Он работает водителем грузовика.
+A1 | nurse | медсестра, медбрат | She is a nurse at a hospital. | Она медсестра в больнице.
+A1 | experience | опыт | I have five years of experience. | У меня пять лет опыта.
+A1 | to start | начинать | When can you start? | Когда вы можете начать?
+A1 | break | перерыв | We have a lunch break at noon. | В полдень у нас обеденный перерыв.
+A1 | day off | выходной | Tomorrow is my day off. | Завтра у меня выходной.
+A1 | team | команда | I like my team. | Мне нравится моя команда.
+A2 | interview | собеседование | I have a job interview tomorrow. | У меня завтра собеседование.
+A2 | résumé | резюме | Please send us your résumé. | Пожалуйста, пришлите нам резюме.
+A2 | to hire | нанять | They want to hire me! | Они хотят меня нанять!
+A2 | to apply for a job | откликнуться на вакансию | I applied for three jobs. | Я откликнулся на три вакансии.
+A2 | hourly wage | почасовая оплата | The hourly wage is 22 dollars. | Почасовая оплата 22 доллара.
+A2 | shift | смена | I work the night shift. | Я работаю в ночную смену.
+A2 | schedule | график | My schedule is flexible. | У меня гибкий график.
+A2 | overtime | сверхурочные | Do you pay for overtime? | Вы платите за сверхурочные?
+A2 | paycheck | зарплата (чек, выплата) | I get my paycheck every two weeks. | Я получаю зарплату каждые две недели.
+A2 | skills | навыки | What skills do you have? | Какие у вас навыки?
+A2 | to be late | опаздывать | Sorry, I'm going to be late. | Простите, я опоздаю.
+A2 | to call in sick | взять больничный (позвонить) | I need to call in sick today. | Мне нужно сегодня отпроситься по болезни.
+A2 | manager | менеджер, руководитель | Can I speak to the manager? | Могу я поговорить с руководителем?
+A2 | company | компания | It's a big company. | Это большая компания.
+A2 | position | должность, вакансия | I'm applying for the position of driver. | Я подаюсь на должность водителя.
+A2 | benefits | соцпакет (страховка, отпуск) | Does the job have benefits? | На этой работе есть соцпакет?
+A2 | health insurance | медицинская страховка | The company offers health insurance. | Компания предоставляет медстраховку.
+A2 | vacation | отпуск | How many vacation days do I get? | Сколько дней отпуска мне положено?
+B1 | Tell me about yourself. | Расскажите о себе. | So, tell me about yourself. | Итак, расскажите о себе.
+B1 | strengths and weaknesses | сильные и слабые стороны | What are your strengths and weaknesses? | Каковы ваши сильные и слабые стороны?
+B1 | reliable | надёжный | I'm reliable and hardworking. | Я надёжный и трудолюбивый.
+B1 | hardworking | трудолюбивый | They need a hardworking person. | Им нужен трудолюбивый человек.
+B1 | to be responsible for | отвечать за | I was responsible for ten people. | Я отвечал за десять человек.
+B1 | to get promoted | получить повышение | She got promoted last month. | В прошлом месяце её повысили.
+B1 | to get a raise | получить прибавку | I asked for a raise. | Я попросил прибавку.
+B1 | to quit | уволиться (самому) | He quit his job last week. | Он уволился на прошлой неделе.
+B1 | to get fired | быть уволенным | He got fired for being late. | Его уволили за опоздания.
+B1 | to get laid off | попасть под сокращение | Fifty people got laid off. | Под сокращение попали пятьдесят человек.
+B1 | reference | рекомендация (контакт) | Can you provide two references? | Можете дать двух рекомендателей?
+B1 | to work remotely | работать удалённо | Can I work remotely on Fridays? | Можно работать удалённо по пятницам?
+B1 | deadline | срок, дедлайн | The deadline is Friday. | Срок — пятница.
+B1 | to clock in | отметиться на работе (начало смены) | Don't forget to clock in. | Не забудь отметиться.
+B1 | job offer | предложение о работе | I got a job offer! | Мне сделали предложение о работе!
+B2 | to negotiate a salary | обсуждать зарплату | It's normal to negotiate a salary in the U.S. | В США нормально торговаться о зарплате.
+B2 | Where do you see yourself in five years? | Кем вы видите себя через пять лет? | Where do you see yourself in five years? — Leading a team. | Кем вы видите себя через пять лет? — Руководителем команды.
+B2 | to be a team player | уметь работать в команде | I'm definitely a team player. | Я точно умею работать в команде.
+B2 | to meet expectations | оправдать ожидания | I always try to meet expectations. | Я всегда стараюсь оправдать ожидания.
+B2 | to follow up | связаться повторно, уточнить | I'm following up on my application. | Я пишу уточнить по моей заявке.
+B2 | to take on responsibilities | брать на себя обязанности | I'm ready to take on more responsibilities. | Я готов взять на себя больше обязанностей.
+B2 | background | опыт, образование | My background is in IT. | У меня опыт в IT.
+B2 | onboarding | адаптация новичка | Onboarding takes two weeks. | Адаптация занимает две недели.
+B2 | performance review | оценка работы | My performance review is next week. | Оценка моей работы на следующей неделе.
+B2 | 401(k) | пенсионный план от работодателя | The company matches 401(k) contributions. | Компания добавляет взносы в пенсионный план.
+B2 | two weeks' notice | предупреждение об уходе за 2 недели | I gave my two weeks' notice. | Я предупредил об уходе за две недели.
+B2 | to be overqualified | быть слишком квалифицированным | They said I was overqualified. | Сказали, что у меня слишком высокая квалификация.

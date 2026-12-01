@@ -1,0 +1,63 @@
+# Быт и магазины.
+# Формат: уровень | английское | перевод | пример | перевод примера
+
+A1 | store | магазин | The store closes at ten. | Магазин закрывается в десять.
+A1 | How much is it? | Сколько это стоит? | Excuse me, how much is it? | Извините, сколько это стоит?
+A1 | cheap | дешёвый | This is really cheap! | Это очень дёшево!
+A1 | expensive | дорогой | Food here is expensive. | Еда здесь дорогая.
+A1 | bag | пакет, сумка | Do you need a bag? | Вам нужен пакет?
+A1 | water | вода | A bottle of water, please. | Бутылку воды, пожалуйста.
+A1 | bread | хлеб | Where is the bread? | Где хлеб?
+A1 | milk | молоко | We need milk and eggs. | Нам нужны молоко и яйца.
+A1 | to buy | покупать | I want to buy a new phone. | Я хочу купить новый телефон.
+A1 | to pay | платить | Can I pay with my phone? | Можно оплатить телефоном?
+A1 | open / closed | открыто / закрыто | Is the pharmacy open? | Аптека открыта?
+A1 | restroom | туалет (в общественном месте) | Where is the restroom? | Где туалет?
+A1 | doctor | врач | I need to see a doctor. | Мне нужно к врачу.
+A1 | bus | автобус | Which bus goes to the mall? | Какой автобус идёт до торгового центра?
+A1 | I'd like… | Я бы хотел… | I'd like a large coffee. | Я бы хотел большой кофе.
+A2 | grocery store | продуктовый магазин | Is there a grocery store nearby? | Рядом есть продуктовый?
+A2 | receipt | чек | Do you want the receipt? | Вам нужен чек?
+A2 | change | сдача | Here's your change. | Вот ваша сдача.
+A2 | aisle | ряд, проход в магазине | Eggs are in aisle five. | Яйца в пятом ряду.
+A2 | checkout | касса | Please go to checkout number three. | Пройдите к кассе номер три.
+A2 | on sale | со скидкой | These shoes are on sale. | Эти туфли со скидкой.
+A2 | to return | вернуть (товар) | I'd like to return this shirt. | Я хочу вернуть эту рубашку.
+A2 | size | размер | Do you have this in a medium size? | У вас есть это в размере M?
+A2 | pharmacy | аптека | The pharmacy is inside the store. | Аптека внутри магазина.
+A2 | prescription | рецепт (врача) | I need to pick up a prescription. | Мне нужно забрать лекарство по рецепту.
+A2 | to go | с собой (о еде) | For here or to go? | Здесь или с собой?
+A2 | the check | счёт (в ресторане) | Can we get the check, please? | Можно счёт, пожалуйста?
+A2 | tip | чаевые | A 15–20% tip is normal here. | Здесь нормально оставлять 15–20% чаевых.
+A2 | gas station | заправка | We need to stop at a gas station. | Нам нужно заехать на заправку.
+A2 | Paper or plastic? | Бумажный или пластиковый пакет? | Paper or plastic? — Paper, please. | Бумажный или пластиковый? — Бумажный, пожалуйста.
+A2 | I'm just looking. | Я просто смотрю. | Can I help you? — I'm just looking, thanks. | Вам помочь? — Я просто смотрю, спасибо.
+A2 | sales tax | налог с продаж | The price doesn't include sales tax. | В цену не входит налог с продаж.
+A2 | mall | торговый центр | Let's go to the mall. | Пойдём в торговый центр.
+B1 | to pick up | забрать | I'll pick up the order at 5. | Я заберу заказ в 5.
+B1 | delivery | доставка | Is delivery free? | Доставка бесплатная?
+B1 | refund | возврат денег | Can I get a refund? | Можно вернуть деньги?
+B1 | store credit | возврат на счёт магазина | We can only give you store credit. | Мы можем вернуть деньги только на счёт магазина.
+B1 | out of stock | нет в наличии | Sorry, it's out of stock. | Извините, этого нет в наличии.
+B1 | coupon | купон | Do you have a coupon? | У вас есть купон?
+B1 | loyalty card | карта лояльности | Do you have our loyalty card? | У вас есть наша карта лояльности?
+B1 | urgent care | клиника неотложной помощи | Let's go to urgent care, not the ER. | Поедем в неотложку, а не в приёмный покой.
+B1 | co-pay | доплата по страховке | My co-pay is 30 dollars. | Моя доплата 30 долларов.
+B1 | to run errands | делать дела (по магазинам и т. п.) | I need to run some errands. | Мне нужно сделать кое-какие дела.
+B1 | to make a reservation | забронировать столик | I'd like to make a reservation for two. | Я бы хотел забронировать столик на двоих.
+B1 | leftovers | остатки еды | Can I get a box for the leftovers? | Можно коробку для остатков?
+B1 | It's on me. | Я угощаю. | Put your wallet away. It's on me. | Убери кошелёк. Я угощаю.
+B1 | to split the bill | разделить счёт | Let's split the bill. | Давай разделим счёт.
+B1 | Can I get…? | Можно мне…? (заказ) | Can I get a burger with no onions? | Можно бургер без лука?
+B2 | to be overcharged | переплатить (ошибка в цене) | I think I was overcharged. | Кажется, с меня взяли лишнее.
+B2 | warranty | гарантия | Is it still under warranty? | На это ещё действует гарантия?
+B2 | to cancel a subscription | отменить подписку | How do I cancel my subscription? | Как мне отменить подписку?
+B2 | to shop around | сравнивать цены | It's worth shopping around for car insurance. | Стоит сравнить цены на автостраховку.
+B2 | a rip-off | грабёж, обдираловка | Ten dollars for water? What a rip-off! | Десять долларов за воду? Грабёж!
+B2 | a good deal | выгодная покупка | That's a really good deal. | Это очень выгодно.
+B2 | bulk | оптом, большой упаковкой | We buy rice in bulk at Costco. | Мы покупаем рис большими упаковками в Costco.
+B2 | price match | сравнять цену с конкурентом | Do you price match? | Вы снижаете цену до цены конкурента?
+B2 | allergic to | аллергия на | I'm allergic to peanuts. | У меня аллергия на арахис.
+B2 | to be backordered | ожидается поставка | The item is backordered for two weeks. | Товар ожидается через две недели.
+B2 | curbside pickup | выдача заказа у машины | We'll use curbside pickup. | Заберём заказ, не выходя из машины.
+B2 | self-checkout | касса самообслуживания | The self-checkout is faster. | Касса самообслуживания быстрее.

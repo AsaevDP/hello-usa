@@ -1,0 +1,104 @@
+# Ядро: 100 самых частых слов английского.
+# Формат: английское | перевод | пример 1 | перевод 1 | пример 2 | перевод 2
+# Эти слова составляют около половины любой речи. Учим их в живых фразах, а не по одному.
+
+the | тот самый (определённый артикль) | Where is the bank? | Где (тот самый) банк? | Close the door, please. | Закрой дверь, пожалуйста.
+be | быть (am / is / are) | I am tired. | Я устал. | Where are you? | Где ты?
+to | к, в; частица перед глаголом | I go to work at nine. | Я иду на работу в девять. | I want to sleep. | Я хочу спать.
+of | (родительный падеж), из | A cup of coffee, please. | Чашку кофе, пожалуйста. | It's the end of the day. | Это конец дня.
+and | и | You and me. | Ты и я. | I'm hungry and tired. | Я голодный и уставший.
+a | один какой-то (неопределённый артикль) | I need a car. | Мне нужна машина. | She has a dog. | У неё есть собака.
+in | в, внутри | I live in Chicago. | Я живу в Чикаго. | The keys are in my bag. | Ключи у меня в сумке.
+that | тот, то; что (союз) | I like that one. | Мне нравится вон тот. | I know that you're busy. | Я знаю, что ты занят.
+have | иметь, у меня есть | I have two kids. | У меня двое детей. | Do you have a minute? | У тебя есть минутка?
+I | я | I'm new here. | Я здесь новенький. | I don't understand. | Я не понимаю.
+it | оно, это | It's cold today. | Сегодня холодно. | I love it! | Мне это очень нравится!
+for | для, за, на (время) | This is for you. | Это тебе. | I waited for an hour. | Я ждал целый час.
+not | не | I'm not sure. | Я не уверен. | It's not my car. | Это не моя машина.
+on | на (поверхности), в (день) | The phone is on the table. | Телефон на столе. | See you on Monday. | Увидимся в понедельник.
+with | с | Coffee with milk, please. | Кофе с молоком, пожалуйста. | I live with my girlfriend. | Я живу со своей девушкой.
+he | он | He is my brother. | Он мой брат. | He works at a hospital. | Он работает в больнице.
+as | как, в качестве | I work as a driver. | Я работаю водителем. | As you know, we're moving. | Как ты знаешь, мы переезжаем.
+you | ты, вы | Thank you! | Спасибо (тебе)! | Can you help me? | Можешь мне помочь?
+do | делать; вспомогательный глагол вопроса | What do you do? | Чем ты занимаешься? | I don't know. | Я не знаю.
+at | в, у (точка, время) | I'm at home. | Я дома. | The meeting is at 3 p.m. | Встреча в 3 часа дня.
+this | этот, это | This is my wife. | Это моя жена. | I like this place. | Мне нравится это место.
+but | но | It's small but nice. | Оно маленькое, но милое. | I tried, but I failed. | Я пытался, но не вышло.
+his | его | This is his car. | Это его машина. | His name is John. | Его зовут Джон.
+by | (кем), у, к (сроку) | I'll finish it by Friday. | Я закончу к пятнице. | The house is by the lake. | Дом у озера.
+from | из, от | Where are you from? | Откуда ты? | A letter from the bank. | Письмо от банка.
+they | они | They are our neighbors. | Они наши соседи. | They live upstairs. | Они живут этажом выше.
+we | мы | We're moving to the U.S. | Мы переезжаем в США. | We need a bigger apartment. | Нам нужна квартира побольше.
+say | сказать, говорить | What did you say? | Что ты сказал? | Say it again, please. | Скажи ещё раз, пожалуйста.
+her | её, ей | I called her yesterday. | Я звонил ей вчера. | Her job is great. | У неё отличная работа.
+she | она | She is a nurse. | Она медсестра. | She speaks English well. | Она хорошо говорит по-английски.
+or | или | Tea or coffee? | Чай или кофе? | Cash or card? | Наличными или картой?
+an | один какой-то (перед гласным звуком) | I need an apartment. | Мне нужна квартира. | It takes an hour. | Это занимает час.
+will | буду (будущее время) | I will call you later. | Я позвоню тебе позже. | It will be OK. | Всё будет хорошо.
+my | мой | This is my phone number. | Это мой номер телефона. | My English is not perfect. | Мой английский не идеален.
+one | один | One coffee, please. | Один кофе, пожалуйста. | Which one? | Какой (из них)?
+all | все, весь | That's all. | Это всё. | All my friends are here. | Все мои друзья здесь.
+would | бы | I would like a coffee. | Я бы хотел кофе. | Would you like some water? | Хочешь воды?
+there | там; there is = есть, имеется | There is a store near my house. | Возле моего дома есть магазин. | Put it over there. | Положи это вон туда.
+their | их | Their house is big. | Их дом большой. | It's their problem. | Это их проблема.
+what | что, какой | What is your name? | Как тебя зовут? | What time is it? | Который час?
+so | так, поэтому | I'm so tired. | Я так устал. | It was late, so I went home. | Было поздно, поэтому я пошёл домой.
+up | вверх (часто в фразовых глаголах) | Wake up! | Просыпайся! | What's up? | Как дела? / Что нового?
+out | наружу (часто в фразовых глаголах) | Let's go out tonight. | Давай сходим куда-нибудь вечером. | Get out of the car. | Выйди из машины.
+if | если | If you need help, call me. | Если нужна помощь, звони. | I don't know if he's home. | Не знаю, дома ли он.
+about | о, про; примерно | What is it about? | О чём это? | It costs about ten dollars. | Это стоит около десяти долларов.
+who | кто | Who is it? | Кто там? | Who is your boss? | Кто твой начальник?
+get | получать, становиться, добираться (универсальный глагол) | I get it. | Я понял. | How do I get to the bank? | Как мне добраться до банка?
+which | который, какой (из) | Which bus goes downtown? | Какой автобус идёт в центр? | Which one do you want? | Какой ты хочешь?
+go | идти, ехать | Let's go! | Пошли! | I go to the gym every day. | Я хожу в спортзал каждый день.
+me | меня, мне | Call me later. | Позвони мне позже. | Excuse me! | Извините!
+when | когда | When do you start? | Когда ты начинаешь? | Call me when you're free. | Позвони, когда освободишься.
+make | делать, создавать | I'll make dinner. | Я приготовлю ужин. | Can I make an appointment? | Можно записаться на приём?
+can | мочь, уметь | Can I help you? | Могу я вам помочь? | I can't hear you. | Я тебя не слышу.
+like | нравиться; как, вроде | I like this city. | Мне нравится этот город. | It looks like rain. | Похоже, будет дождь.
+time | время, раз | I don't have time. | У меня нет времени. | This is my first time here. | Я здесь впервые.
+no | нет, никакой | No, thanks. | Нет, спасибо. | No problem! | Без проблем!
+just | только что, просто | I just got here. | Я только что пришёл. | Just a moment, please. | Минутку, пожалуйста.
+him | его, ему | I know him. | Я его знаю. | Tell him to call me. | Скажи ему, чтобы позвонил мне.
+know | знать | I don't know. | Я не знаю. | Do you know where it is? | Ты знаешь, где это?
+take | брать, занимать (время), ехать на | I'll take it. | Я возьму это. | It takes 20 minutes. | Это занимает 20 минут.
+people | люди | People here are friendly. | Люди здесь дружелюбные. | How many people? | Сколько человек?
+into | в (движение внутрь) | Come into the room. | Заходи в комнату. | We moved into a new apartment. | Мы переехали в новую квартиру.
+year | год | We moved here last year. | Мы переехали сюда в прошлом году. | Happy New Year! | С Новым годом!
+your | твой, ваш | What's your phone number? | Какой у тебя номер телефона? | Is this your bag? | Это твоя сумка?
+good | хороший | Good morning! | Доброе утро! | That's a good idea. | Это хорошая идея.
+some | немного, несколько | I need some help. | Мне нужна помощь. | Do you want some water? | Хочешь воды?
+could | мог бы | Could you repeat that? | Не могли бы вы повторить? | I could help you tomorrow. | Я мог бы помочь тебе завтра.
+them | их, им | I see them every day. | Я вижу их каждый день. | Give them my number. | Дай им мой номер.
+see | видеть | See you later! | Увидимся! | I see. | Понятно.
+other | другой | The other one, please. | Другой, пожалуйста. | On the other hand… | С другой стороны…
+than | чем (при сравнении) | It's cheaper than in New York. | Это дешевле, чем в Нью-Йорке. | She is older than me. | Она старше меня.
+then | потом, тогда | First coffee, then work. | Сначала кофе, потом работа. | OK, see you then. | Хорошо, тогда увидимся.
+now | сейчас | I'm busy right now. | Я сейчас занят. | Let's go now. | Пойдём сейчас.
+look | смотреть, выглядеть | Look at this! | Посмотри на это! | You look great. | Ты отлично выглядишь.
+only | только | Only five dollars. | Всего пять долларов. | I only speak a little English. | Я говорю по-английски совсем немного.
+come | приходить | Come here! | Иди сюда! | Can you come tomorrow? | Можешь прийти завтра?
+its | его, её (о предмете) | The city is known for its food. | Город известен своей едой. | The dog wants its toy. | Собака хочет свою игрушку.
+over | над, через, закончился | The game is over. | Игра закончилась. | Come over tonight. | Заходи сегодня вечером.
+think | думать | I think so. | Думаю, да. | What do you think? | Что ты думаешь?
+also | также, тоже | I also need a receipt. | Мне также нужен чек. | She also speaks Spanish. | Она также говорит по-испански.
+back | назад, обратно | I'll be right back. | Я сейчас вернусь. | Call me back, please. | Перезвони мне, пожалуйста.
+after | после | See you after work. | Увидимся после работы. | After lunch, I have a meeting. | После обеда у меня встреча.
+use | использовать | Can I use your phone? | Можно воспользоваться твоим телефоном? | How do you use this? | Как этим пользоваться?
+two | два | Two tickets, please. | Два билета, пожалуйста. | I have two questions. | У меня два вопроса.
+how | как | How are you? | Как дела? | How much is it? | Сколько это стоит?
+our | наш | This is our new home. | Это наш новый дом. | Our flight is at noon. | Наш рейс в полдень.
+work | работа; работать | I'm at work. | Я на работе. | It doesn't work. | Это не работает.
+first | первый, сначала | Is this your first time in the U.S.? | Ты впервые в США? | First, fill out this form. | Сначала заполните эту форму.
+well | хорошо; ну | I don't feel well. | Я плохо себя чувствую. | Well, I'm not sure. | Ну, я не уверен.
+way | путь, способ | Is this the way to the station? | Это дорога к станции? | No way! | Да ладно! / Ни за что!
+even | даже | It's even better. | Это даже лучше. | He didn't even call. | Он даже не позвонил.
+new | новый | I need a new phone. | Мне нужен новый телефон. | What's new? | Что нового?
+want | хотеть | I want to go home. | Я хочу домой. | Do you want coffee? | Хочешь кофе?
+because | потому что | I'm late because of traffic. | Я опоздал из-за пробок. | I'm learning English because we're moving. | Я учу английский, потому что мы переезжаем.
+any | какой-нибудь, любой | Do you have any questions? | У вас есть вопросы? | Any time! | Обращайся в любое время!
+these | эти | These shoes are nice. | Эти туфли классные. | How much are these? | Сколько стоят эти?
+give | давать | Give me a second. | Дай мне секунду. | Can you give me a discount? | Можете дать мне скидку?
+day | день | Have a nice day! | Хорошего дня! | I work five days a week. | Я работаю пять дней в неделю.
+most | большинство, самый | Most people here drive. | Большинство людей здесь ездят на машине. | It's the most popular place. | Это самое популярное место.
+us | нас, нам | Call us anytime. | Звоните нам в любое время. | Can you help us? | Можете нам помочь?

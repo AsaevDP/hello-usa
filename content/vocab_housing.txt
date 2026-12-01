@@ -1,0 +1,63 @@
+# Аренда жилья.
+# Формат: уровень | английское | перевод | пример | перевод примера
+
+A1 | apartment | квартира | We're looking for an apartment. | Мы ищем квартиру.
+A1 | house | дом | They live in a big house. | Они живут в большом доме.
+A1 | room | комната | The room is very bright. | Комната очень светлая.
+A1 | bedroom | спальня | It's a two-bedroom apartment. | Это квартира с двумя спальнями.
+A1 | bathroom | ванная | Where is the bathroom? | Где ванная?
+A1 | kitchen | кухня | The kitchen is small but nice. | Кухня маленькая, но милая.
+A1 | rent | арендная плата; снимать | How much is the rent? | Сколько стоит аренда?
+A1 | key | ключ | Here are your keys. | Вот ваши ключи.
+A1 | floor | этаж; пол | We live on the third floor. | Мы живём на третьем этаже.
+A1 | window | окно | The window doesn't open. | Окно не открывается.
+A1 | door | дверь | Please lock the door. | Пожалуйста, закрой дверь на замок.
+A1 | big / small | большой / маленький | The living room is big. | Гостиная большая.
+A1 | quiet | тихий | Is it a quiet neighborhood? | Это тихий район?
+A1 | parking | парковка | Is parking included? | Парковка включена?
+A1 | near | рядом, близко | Is there a store near here? | Рядом есть магазин?
+A2 | for rent | сдаётся | I saw a sign: "For rent". | Я видел вывеску «Сдаётся».
+A2 | landlord | арендодатель, хозяин | Our landlord is very nice. | Наш арендодатель очень приятный.
+A2 | tenant | арендатор, жилец | The tenant must pay rent on time. | Жилец должен платить вовремя.
+A2 | lease | договор аренды | We signed a one-year lease. | Мы подписали договор на год.
+A2 | security deposit | залог | The security deposit is one month's rent. | Залог равен месячной аренде.
+A2 | utilities | коммунальные услуги | Are utilities included in the rent? | Коммунальные услуги включены в аренду?
+A2 | furnished | меблированный | Is the apartment furnished? | Квартира с мебелью?
+A2 | to move in | въехать | When can we move in? | Когда мы можем въехать?
+A2 | to move out | съехать | We're moving out next month. | Мы съезжаем в следующем месяце.
+A2 | neighborhood | район | It's a safe neighborhood. | Это безопасный район.
+A2 | laundry | прачечная, стирка | Is there laundry in the building? | В доме есть прачечная?
+A2 | air conditioning (AC) | кондиционер | The AC isn't working. | Кондиционер не работает.
+A2 | heating | отопление | Is heating included? | Отопление включено?
+A2 | studio | студия (однокомнатная) | A studio is cheaper. | Студия дешевле.
+A2 | pet-friendly | можно с животными | Is the building pet-friendly? | В доме можно с животными?
+A2 | to schedule a viewing | записаться на просмотр | Can we schedule a viewing for Saturday? | Можно записаться на просмотр в субботу?
+A2 | per month | в месяц | The rent is 1,800 dollars per month. | Аренда 1 800 долларов в месяц.
+A2 | downtown | центр города | We want to live downtown. | Мы хотим жить в центре.
+B1 | rental application | анкета арендатора | Please fill out the rental application. | Пожалуйста, заполните анкету арендатора.
+B1 | background check | проверка биографии | They will run a background check. | Они проведут проверку биографии.
+B1 | proof of income | подтверждение дохода | We need proof of income. | Нам нужно подтверждение дохода.
+B1 | pay stub | расчётный листок | Bring your last two pay stubs. | Принесите два последних расчётных листка.
+B1 | to break a lease | расторгнуть договор досрочно | There's a fee to break the lease. | За досрочное расторжение договора есть штраф.
+B1 | maintenance request | заявка на ремонт | I submitted a maintenance request online. | Я подал заявку на ремонт онлайн.
+B1 | leaking | протекает | The kitchen sink is leaking. | Кухонная раковина протекает.
+B1 | to fix | починить | When can you fix the heater? | Когда вы сможете починить обогреватель?
+B1 | roommate | сосед по квартире | I'm looking for a roommate. | Я ищу соседа по квартире.
+B1 | appliances | бытовая техника | All appliances are included. | Вся бытовая техника включена.
+B1 | move-in date | дата въезда | What's the earliest move-in date? | Какая самая ранняя дата въезда?
+B1 | first and last month's rent | оплата за первый и последний месяц | They want first and last month's rent upfront. | Они хотят оплату за первый и последний месяц вперёд.
+B1 | cosigner | поручитель | We don't have a cosigner. | У нас нет поручителя.
+B1 | to renew a lease | продлить договор | Do you plan to renew your lease? | Вы планируете продлевать договор?
+B1 | listing | объявление | I saw your listing on Zillow. | Я увидел ваше объявление на Zillow.
+B2 | rent increase | повышение арендной платы | We got a notice about a rent increase. | Нам пришло уведомление о повышении аренды.
+B2 | notice | уведомление, предупреждение | You need to give 30 days' notice. | Нужно предупредить за 30 дней.
+B2 | wear and tear | естественный износ | Normal wear and tear is not deducted. | За обычный износ из залога не вычитают.
+B2 | to deduct | вычесть, удержать | They deducted 200 dollars from our deposit. | Они удержали 200 долларов из нашего залога.
+B2 | renter's insurance | страховка арендатора | Renter's insurance is required. | Страховка арендатора обязательна.
+B2 | sublet | пересдать (субаренда) | Can I sublet the apartment for the summer? | Могу я пересдать квартиру на лето?
+B2 | HOA | ассоциация домовладельцев | The HOA has strict rules. | У ассоциации домовладельцев строгие правила.
+B2 | to negotiate the rent | торговаться об аренде | Is there any room to negotiate the rent? | Можно ли поторговаться по аренде?
+B2 | amenities | удобства (бассейн, спортзал и т. п.) | The building has great amenities. | В доме отличные удобства.
+B2 | pest control | борьба с вредителями | We need pest control. We saw roaches. | Нам нужна обработка от вредителей. Мы видели тараканов.
+B2 | eviction | выселение | Late rent can lead to eviction. | Просрочка аренды может привести к выселению.
+B2 | walk-through inspection | совместный осмотр квартиры | Let's do a walk-through inspection before we move in. | Давайте вместе осмотрим квартиру перед въездом.

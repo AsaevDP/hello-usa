@@ -1,0 +1,273 @@
+# Диалоги по ситуациям.
+# Заголовок: == тема | уровень | название по-русски
+# Реплики: A: English | перевод   (A и B — два собеседника)
+
+== smalltalk | A1 | Знакомство с соседом
+A: Hi! I'm Mike. I live next door. | Привет! Я Майк. Живу по соседству.
+B: Hi, Mike! I'm Anna. Nice to meet you. | Привет, Майк! Я Анна. Приятно познакомиться.
+A: Nice to meet you too. Are you new here? | Мне тоже. Вы здесь новенькие?
+B: Yes, we just moved in last week. | Да, мы въехали на прошлой неделе.
+A: Welcome to the neighborhood! Where are you from? | Добро пожаловать в район! Откуда вы?
+B: We're from Europe. | Мы из Европы.
+A: Cool! If you need anything, just knock. | Здорово! Если что-то понадобится, просто постучите.
+B: Thank you so much! | Большое спасибо!
+
+== smalltalk | A1 | Утро у кофейни
+A: Good morning! How are you? | Доброе утро! Как дела?
+B: I'm good, thanks. And you? | Хорошо, спасибо. А у вас?
+A: Great, thanks. Beautiful day, isn't it? | Отлично, спасибо. Прекрасный день, правда?
+B: Yes, it's really warm today. | Да, сегодня очень тепло.
+A: Have a good day! | Хорошего дня!
+B: You too! | И вам!
+
+== smalltalk | A2 | Не расслышал
+A: Hey, are you coming to the barbecue on Saturday? | Привет, придёшь на барбекю в субботу?
+B: Sorry, could you say that again? | Извини, можешь повторить?
+A: The barbecue. Saturday. At my place. | Барбекю. В субботу. У меня.
+B: Oh, a barbecue! Sounds good. What time? | А, барбекю! Звучит здорово. Во сколько?
+A: Around four. Bring your girlfriend! | Около четырёх. Приходи с девушкой!
+B: Sure! Can we bring something? | Конечно! Нам что-нибудь принести?
+A: Maybe some drinks. | Может, напитки.
+B: No problem. See you then! | Без проблем. Тогда увидимся!
+
+== smalltalk | A2 | На работе с коллегой
+A: Hey! How was your weekend? | Привет! Как выходные?
+B: It was great. We went to the beach. | Отлично. Мы ездили на пляж.
+A: Nice! Which one? | Классно! На какой?
+B: I don't remember the name. It was really beautiful. | Не помню названия. Было очень красиво.
+A: How long have you been in the U.S.? | Как давно ты в США?
+B: Only two months. I'm still getting used to everything. | Всего два месяца. Я ещё ко всему привыкаю.
+A: Your English is really good! | У тебя очень хороший английский!
+B: Thanks! I'm working on it. | Спасибо! Я над ним работаю.
+
+== smalltalk | B1 | Приглашение потусоваться
+A: Hey, what are you up to this weekend? | Слушай, какие планы на выходные?
+B: Nothing much. Why? | Ничего особенного. А что?
+A: A few of us are gonna hang out at the park. Wanna come? | Мы с ребятами собираемся потусоваться в парке. Хочешь с нами?
+B: I'd love to! What time are you meeting? | С удовольствием! Во сколько встречаетесь?
+A: Around noon. We'll grab some food too. | Около полудня. Ещё возьмём что-нибудь поесть.
+B: Sounds great. Should I bring anything? | Звучит отлично. Мне что-нибудь принести?
+A: Nah, just yourself. | Не, просто приходи.
+B: Cool, I'll be there. | Круто, буду.
+
+== smalltalk | B2 | Случайная встреча
+A: No way! Lisa? I haven't seen you in ages! | Да ладно! Лиза? Сто лет тебя не видел!
+B: Oh my gosh, hi! It's been a while! What are you doing here? | Боже, привет! Давно не виделись! Что ты тут делаешь?
+A: I just moved to this area, actually. Small world! | Вообще-то я только что переехал в этот район. Мир тесен!
+B: That's awesome. How are you liking it so far? | Здорово. Как тебе пока что?
+A: To be honest, it's taking some getting used to, but I love it. | Честно говоря, нужно время, чтобы привыкнуть, но мне нравится.
+B: We should totally catch up over coffee sometime. | Нам обязательно надо как-нибудь выпить кофе и поболтать.
+A: I'd love that. Let me get your number. | С удовольствием. Дай мне свой номер.
+
+== docs | A1 | В очереди в учреждении
+A: Next, please! | Следующий!
+B: Hi. I have an appointment at ten. | Здравствуйте. У меня запись на десять.
+A: What's your last name? | Ваша фамилия?
+B: Ivanova. I-V-A-N-O-V-A. | Иванова. И-В-А-Н-О-В-А.
+A: OK. Can I see your passport, please? | Хорошо. Можно ваш паспорт?
+B: Here you go. | Вот, пожалуйста.
+A: Thank you. Please sign here. | Спасибо. Подпишите здесь, пожалуйста.
+
+== docs | A2 | Открыть счёт в банке
+A: Hi, how can I help you today? | Здравствуйте, чем могу помочь?
+B: Hi. I'd like to open a checking account. | Здравствуйте. Я бы хотел открыть текущий счёт.
+A: Sure. Do you have two forms of ID? | Конечно. У вас есть два документа?
+B: I have my passport and my driver's license. | У меня есть паспорт и водительские права.
+A: Perfect. And do you have proof of address? | Отлично. А подтверждение адреса есть?
+B: Yes, here is my lease. | Да, вот мой договор аренды.
+A: Great. Is there anything else? Maybe a savings account? | Отлично. Что-нибудь ещё? Может, сберегательный счёт?
+B: Not today, thanks. Is there a monthly fee? | Не сегодня, спасибо. Есть ежемесячная плата?
+A: No fee if you have direct deposit. | Без платы, если у вас прямое зачисление зарплаты.
+
+== docs | A2 | В DMV
+A: Hi, what are you here for today? | Здравствуйте, по какому вы вопросу?
+B: I need to get a driver's license. | Мне нужно получить права.
+A: Do you have an appointment? | У вас есть запись?
+B: Yes, at 2:30. | Да, на 2:30.
+A: OK. Please fill out this form and take a number. | Хорошо. Заполните этот бланк и возьмите номерок.
+B: How long is the wait? | Сколько ждать?
+A: About forty minutes. | Минут сорок.
+B: OK, thank you. | Хорошо, спасибо.
+
+== docs | B1 | Перевод денег
+A: Hi, I want to transfer money to my parents in Europe. | Здравствуйте, я хочу перевести деньги родителям в Европу.
+B: Sure. You can do a wire transfer. Do you have their bank details? | Конечно. Можно сделать банковский перевод. У вас есть их реквизиты?
+A: Yes, I have the IBAN and the SWIFT code. | Да, у меня есть IBAN и SWIFT-код.
+B: Great. The fee is thirty-five dollars. | Отлично. Комиссия тридцать пять долларов.
+A: That's a lot. Is there a cheaper way? | Это дорого. Есть способ дешевле?
+B: Some online services are cheaper, but they have limits. | Некоторые онлайн-сервисы дешевле, но у них есть лимиты.
+A: OK, I'll think about it. How long does a wire take? | Хорошо, подумаю. Сколько идёт перевод?
+B: Usually one to three business days. | Обычно от одного до трёх рабочих дней.
+
+== docs | B2 | Подозрительное списание
+A: Hi, I'm calling because I see a charge I don't recognize. | Здравствуйте, я звоню, потому что вижу списание, которое не узнаю.
+B: I'm sorry to hear that. Can you verify your identity first? | Мне жаль это слышать. Можете сначала подтвердить свою личность?
+A: Sure. My date of birth is March 5th, 1992. | Конечно. Моя дата рождения — 5 марта 1992 года.
+B: Thank you. Which transaction are you talking about? | Спасибо. О какой операции идёт речь?
+A: A charge for 240 dollars from an online store yesterday. | Списание на 240 долларов от интернет-магазина вчера.
+B: I see it. It's still pending. Would you like to dispute it? | Вижу. Оно ещё в обработке. Хотите его оспорить?
+A: Yes, please. And can you freeze my card? | Да, пожалуйста. И можете заблокировать карту?
+B: Done. We'll send you a new card in the mail. | Готово. Мы пришлём вам новую карту по почте.
+
+== housing | A1 | Звонок по объявлению
+A: Hello? | Алло?
+B: Hi! I'm calling about the apartment for rent. | Здравствуйте! Я звоню по поводу квартиры в аренду.
+A: Yes, it's still available. | Да, она ещё свободна.
+B: Great! How much is the rent? | Отлично! Сколько стоит аренда?
+A: It's 1,500 dollars a month. | 1 500 долларов в месяц.
+B: How many bedrooms? | Сколько спален?
+A: Two bedrooms and one bathroom. | Две спальни и одна ванная.
+B: Can we see it on Saturday? | Можно посмотреть в субботу?
+A: Sure, at eleven. | Конечно, в одиннадцать.
+
+== housing | A2 | Просмотр квартиры
+A: Come on in. This is the living room. | Проходите. Это гостиная.
+B: It's really bright! Is the apartment furnished? | Очень светло! Квартира с мебелью?
+A: No, but all appliances are included. | Нет, но вся бытовая техника включена.
+B: Are utilities included in the rent? | Коммуналка включена в аренду?
+A: Water and trash, yes. Electricity, no. | Вода и вывоз мусора — да. Электричество — нет.
+B: Is there laundry in the building? | В доме есть прачечная?
+A: Yes, in the basement. | Да, в подвале.
+B: And is it pet-friendly? We have a cat. | А с животными можно? У нас кот.
+A: Cats are OK. There's a small pet fee. | С котами можно. Есть небольшая плата за животное.
+
+== housing | A2 | Подписание договора
+A: So, here is the lease. It's for twelve months. | Итак, вот договор аренды. На двенадцать месяцев.
+B: OK. How much is the security deposit? | Хорошо. Какой залог?
+A: One month's rent. | Месячная арендная плата.
+B: When can we move in? | Когда мы можем въехать?
+A: On the first of the month. | Первого числа.
+B: And when is the rent due? | А когда нужно платить аренду?
+A: On the first of every month. You can pay online. | Первого числа каждого месяца. Можно платить онлайн.
+B: Perfect. Where do I sign? | Отлично. Где подписать?
+
+== housing | B1 | Что-то сломалось
+A: Hi, this is Anna from apartment 4B. | Здравствуйте, это Анна из квартиры 4B.
+B: Hi, Anna. What's going on? | Здравствуйте, Анна. Что случилось?
+A: The kitchen sink is leaking and the heater isn't working. | На кухне протекает раковина и не работает обогреватель.
+B: Oh no. Did you submit a maintenance request? | Ой. Вы подали заявку на ремонт?
+A: Yes, two days ago, but nobody came. | Да, два дня назад, но никто не пришёл.
+B: I'm sorry about that. I'll send someone tomorrow morning. | Прошу прощения. Пришлю кого-нибудь завтра утром.
+A: Thank you. What time should we expect them? | Спасибо. Во сколько их ждать?
+B: Between nine and twelve. | Между девятью и двенадцатью.
+
+== housing | B2 | Переезд и залог
+A: Hi, we're moving out at the end of the month. | Здравствуйте, мы съезжаем в конце месяца.
+B: Did you give thirty days' notice? | Вы предупредили за тридцать дней?
+A: Yes, we sent it by email on the first. | Да, мы отправили письмо первого числа.
+B: Great. Let's schedule a walk-through inspection. | Отлично. Давайте назначим совместный осмотр.
+A: Sure. When will we get our security deposit back? | Конечно. Когда нам вернут залог?
+B: Within twenty-one days, minus any damages. | В течение двадцати одного дня, за вычетом повреждений.
+A: The scratches on the floor were there before. That's normal wear and tear. | Царапины на полу были до нас. Это обычный износ.
+B: Don't worry, we don't deduct for normal wear and tear. | Не волнуйтесь, за обычный износ мы не удерживаем.
+
+== work | A1 | Первый день на работе
+A: Hi! Are you the new driver? | Привет! Ты новый водитель?
+B: Yes, I'm Alex. Today is my first day. | Да, я Алекс. Сегодня мой первый день.
+A: Welcome! I'm Joe, your manager. | Добро пожаловать! Я Джо, твой руководитель.
+B: Nice to meet you, Joe. | Приятно познакомиться, Джо.
+A: Your shift is from seven to three. | Твоя смена с семи до трёх.
+B: OK. When is the lunch break? | Хорошо. Когда обеденный перерыв?
+A: At noon. Thirty minutes. | В полдень. Тридцать минут.
+B: Got it. Thanks! | Понял. Спасибо!
+
+== work | A2 | Отпроситься по болезни
+A: Hi, Joe. It's Alex. | Привет, Джо. Это Алекс.
+B: Hey, Alex. What's up? | Привет, Алекс. Что случилось?
+A: I'm sorry, I need to call in sick today. I have a fever. | Извини, мне нужно сегодня отпроситься по болезни. У меня температура.
+B: Oh no. Feel better! Do you need a doctor's note? | Ой. Выздоравливай! Тебе нужна справка от врача?
+A: Do I need one? | А она нужна?
+B: Only if you're out more than two days. | Только если не выходишь больше двух дней.
+A: OK. I'll let you know about tomorrow. | Хорошо. Сообщу насчёт завтра.
+B: Sounds good. Take care! | Договорились. Береги себя!
+
+== work | A2 | Вопросы о вакансии
+A: Hi, I'm calling about the warehouse position. | Здравствуйте, я звоню по поводу вакансии на складе.
+B: Great. Do you have any experience? | Отлично. У вас есть опыт?
+A: Yes, three years in a warehouse back home. | Да, три года на складе у себя на родине.
+B: Perfect. It's full-time, forty hours a week. | Отлично. Это полный день, сорок часов в неделю.
+A: What's the hourly wage? | Какая почасовая оплата?
+B: Twenty-one dollars, and overtime is time and a half. | Двадцать один доллар, а сверхурочные в полуторном размере.
+A: Does the job have benefits? | Есть соцпакет?
+B: Yes, health insurance after ninety days. | Да, медстраховка через девяносто дней.
+
+== work | B1 | Собеседование
+A: So, tell me about yourself. | Итак, расскажите о себе.
+B: Sure. I'm an electrician with eight years of experience. | Конечно. Я электрик с восьмилетним опытом.
+A: Why do you want to work for our company? | Почему вы хотите работать в нашей компании?
+B: You have a great reputation, and I want to grow. | У вас отличная репутация, и я хочу развиваться.
+A: What are your strengths? | Каковы ваши сильные стороны?
+B: I'm reliable, hardworking, and I learn fast. | Я надёжный, трудолюбивый и быстро учусь.
+A: And your weaknesses? | А слабые?
+B: My English is still improving, but I'm working on it every day. | Мой английский ещё улучшается, но я работаю над ним каждый день.
+A: Great. Do you have any questions for us? | Отлично. У вас есть вопросы к нам?
+B: Yes. What does a typical day look like? | Да. Как выглядит обычный рабочий день?
+
+== work | B2 | Разговор о зарплате
+A: We'd like to offer you the position. | Мы хотели бы предложить вам эту должность.
+B: Thank you! I'm really excited. Could you tell me more about the salary? | Спасибо! Я очень рад. Не могли бы вы рассказать подробнее о зарплате?
+A: The starting salary is fifty-five thousand a year. | Начальная зарплата — пятьдесят пять тысяч в год.
+B: I appreciate the offer. Based on my background, I was hoping for sixty. | Ценю ваше предложение. С учётом моего опыта я рассчитывал на шестьдесят.
+A: I understand. I can't go to sixty, but I can do fifty-eight. | Понимаю. До шестидесяти не могу, но могу дать пятьдесят восемь.
+B: That works for me. And what about the 401(k)? | Меня это устраивает. А как насчёт пенсионного плана?
+A: We match up to four percent. | Мы добавляем до четырёх процентов.
+B: Great. I'm happy to accept. | Отлично. С радостью принимаю.
+
+== daily | A1 | В кофейне
+A: Hi! What can I get for you? | Здравствуйте! Что вам предложить?
+B: Hi. Can I get a large coffee, please? | Здравствуйте. Можно большой кофе?
+A: Sure. For here or to go? | Конечно. Здесь или с собой?
+B: To go, please. | С собой, пожалуйста.
+A: Anything else? | Что-нибудь ещё?
+B: No, that's it. How much is it? | Нет, это всё. Сколько с меня?
+A: Three fifty. | Три пятьдесят.
+B: Here you go. | Вот, пожалуйста.
+
+== daily | A1 | На кассе в магазине
+A: Hi! Did you find everything OK? | Здравствуйте! Всё нашли?
+B: Yes, thanks. | Да, спасибо.
+A: Do you need a bag? | Вам нужен пакет?
+B: Yes, please. | Да, пожалуйста.
+A: Your total is twenty-four ninety. | С вас двадцать четыре девяносто.
+B: Can I pay by card? | Можно картой?
+A: Sure. Do you want the receipt? | Конечно. Чек нужен?
+B: No, thanks. Have a good day! | Нет, спасибо. Хорошего дня!
+
+== daily | A2 | В ресторане
+A: Hi, guys. Are you ready to order? | Привет. Готовы заказать?
+B: Yes. Can I get the chicken salad, please? | Да. Можно куриный салат?
+A: Sure. And for you? | Конечно. А вам?
+B: I'll have the burger with no onions. | Мне бургер без лука.
+A: Anything to drink? | Что будете пить?
+B: Just water, please. | Просто воду, пожалуйста.
+A: Here's your food. Enjoy! | Ваша еда. Приятного аппетита!
+B: Thank you. Can we get the check, please? | Спасибо. Можно счёт, пожалуйста?
+
+== daily | B1 | Вернуть товар
+A: Hi, I'd like to return this jacket. | Здравствуйте, я хотел бы вернуть эту куртку.
+B: Sure. Is there anything wrong with it? | Конечно. С ней что-то не так?
+A: It's too small. Do you have it in a large? | Она мала. Есть такая же размера L?
+B: Let me check. Sorry, it's out of stock. | Сейчас проверю. Извините, нет в наличии.
+A: Then can I get a refund? | Тогда можно вернуть деньги?
+B: Do you have the receipt? | У вас есть чек?
+A: Yes, here it is. | Да, вот он.
+B: Great. The refund will go back to your card in 3–5 days. | Отлично. Деньги вернутся на карту через 3–5 дней.
+
+== daily | B1 | У врача: запись в клинику
+A: Urgent care, how can I help you? | Неотложная помощь, чем могу помочь?
+B: Hi, I have a bad sore throat and a fever. Can I come in today? | Здравствуйте, у меня сильно болит горло и температура. Можно прийти сегодня?
+A: Sure. Do you have insurance? | Конечно. У вас есть страховка?
+B: Yes, through my job. | Да, от работы.
+A: Your co-pay will be about thirty dollars. | Ваша доплата будет около тридцати долларов.
+B: OK. Do I need an appointment? | Хорошо. Нужно записываться?
+A: No, it's walk-in. Just bring your ID and insurance card. | Нет, приём без записи. Просто возьмите удостоверение и страховую карту.
+
+== daily | B2 | Ошибка в цене
+A: Excuse me, I think I was overcharged. | Извините, кажется, с меня взяли лишнее.
+B: Let me take a look. What seems to be the problem? | Давайте посмотрю. В чём проблема?
+A: The shelf said these were on sale for 4.99, but I paid 6.49. | На полке было написано, что они со скидкой за 4,99, а я заплатил 6,49.
+B: You're right, the sale price didn't come through. I'm sorry about that. | Вы правы, скидка не прошла. Прошу прощения.
+A: No worries. Can you fix it? | Ничего страшного. Можете исправить?
+B: Of course. I'll refund the difference to your card. | Конечно. Верну разницу на вашу карту.
+A: Thanks. Also, do you price match? | Спасибо. А ещё вы делаете цену как у конкурентов?
+B: We do, as long as it's a local store and the same item. | Да, если это местный магазин и тот же товар.

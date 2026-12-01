@@ -1,0 +1,63 @@
+# Документы и банк.
+# Формат: уровень | английское | перевод | пример | перевод примера
+
+A1 | passport | паспорт | Can I see your passport, please? | Можно ваш паспорт, пожалуйста?
+A1 | bank | банк | The bank opens at nine. | Банк открывается в девять.
+A1 | money | деньги | I need to send money. | Мне нужно отправить деньги.
+A1 | cash | наличные | Do you take cash? | Вы принимаете наличные?
+A1 | card | карта | Can I pay by card? | Можно оплатить картой?
+A1 | address | адрес | What's your address? | Какой у вас адрес?
+A1 | phone number | номер телефона | Can I have your phone number? | Можно ваш номер телефона?
+A1 | first name | имя | Write your first name here. | Напишите здесь своё имя.
+A1 | last name | фамилия | What's your last name? | Какая у вас фамилия?
+A1 | date of birth | дата рождения | What's your date of birth? | Какая у вас дата рождения?
+A1 | to sign | подписать | Sign here, please. | Подпишите здесь, пожалуйста.
+A1 | form | бланк, анкета | Please fill out this form. | Пожалуйста, заполните этот бланк.
+A1 | ID | удостоверение личности | Do you have a photo ID? | У вас есть документ с фото?
+A1 | office | офис, учреждение | The office is closed on Sunday. | В воскресенье учреждение закрыто.
+A1 | appointment | запись на приём | I have an appointment at ten. | У меня запись на десять.
+A2 | to fill out | заполнить (бланк) | You need to fill out an application. | Вам нужно заполнить заявление.
+A2 | checking account | текущий счёт (для повседневных трат) | I'd like to open a checking account. | Я бы хотел открыть текущий счёт.
+A2 | savings account | сберегательный счёт | I put money in my savings account. | Я кладу деньги на сберегательный счёт.
+A2 | debit card | дебетовая карта | Your debit card will come in the mail. | Дебетовая карта придёт по почте.
+A2 | credit card | кредитная карта | I don't have a credit card yet. | У меня пока нет кредитной карты.
+A2 | ATM | банкомат | Is there an ATM nearby? | Рядом есть банкомат?
+A2 | to withdraw | снять (деньги) | I want to withdraw 100 dollars. | Я хочу снять 100 долларов.
+A2 | to deposit | положить, внести (деньги) | I'd like to deposit this check. | Я бы хотел внести этот чек.
+A2 | balance | баланс, остаток | What's my account balance? | Какой у меня остаток на счёте?
+A2 | fee | комиссия, сбор | Is there a monthly fee? | Есть ежемесячная плата?
+A2 | Social Security number (SSN) | номер социального страхования | You need an SSN to work. | Чтобы работать, нужен номер социального страхования.
+A2 | driver's license | водительские права | I need to get a driver's license. | Мне нужно получить водительские права.
+A2 | DMV | автоинспекция (выдаёт права и ID) | I have an appointment at the DMV. | У меня запись в DMV.
+A2 | proof of address | подтверждение адреса | A utility bill works as proof of address. | Счёт за коммуналку подходит как подтверждение адреса.
+A2 | copy | копия | Do you need a copy of my passport? | Вам нужна копия моего паспорта?
+A2 | to wait in line | стоять в очереди | We waited in line for an hour. | Мы простояли в очереди час.
+A2 | Next, please! | Следующий! | Next, please! — Hi, I have an appointment. | Следующий! — Здравствуйте, у меня запись.
+A2 | ZIP code | почтовый индекс | What's your ZIP code? | Какой у вас почтовый индекс?
+B1 | to apply for | подать заявление на | I want to apply for a credit card. | Я хочу оформить кредитную карту.
+B1 | application | заявление, заявка | Your application is being processed. | Ваше заявление на рассмотрении.
+B1 | to transfer money | перевести деньги | How can I transfer money to Europe? | Как мне перевести деньги в Европу?
+B1 | routing number | код банка (для переводов) | You'll need your routing number for direct deposit. | Для прямого зачисления понадобится код банка.
+B1 | direct deposit | прямое зачисление зарплаты | My salary comes by direct deposit. | Моя зарплата приходит прямым зачислением.
+B1 | credit score | кредитный рейтинг | A good credit score helps you rent an apartment. | Хороший кредитный рейтинг помогает снять квартиру.
+B1 | to build credit | создать кредитную историю | A secured card can help you build credit. | Обеспеченная карта поможет создать кредитную историю.
+B1 | statement | выписка | Your monthly statement is online. | Ваша ежемесячная выписка доступна онлайн.
+B1 | overdraft | овердрафт, уход в минус | I got an overdraft fee. | С меня взяли плату за уход в минус.
+B1 | to verify | подтвердить, проверить | We need to verify your identity. | Нам нужно подтвердить вашу личность.
+B1 | work permit | разрешение на работу | My work permit is valid for two years. | Моё разрешение на работу действует два года.
+B1 | green card | грин-карта (вид на жительство) | She just got her green card. | Она только что получила грин-карту.
+B1 | expiration date | срок действия | Check the expiration date on your passport. | Проверь срок действия паспорта.
+B1 | to renew | продлить | I need to renew my license. | Мне нужно продлить права.
+B1 | the mail | почта (письма) | It will arrive in the mail in 7–10 days. | Это придёт по почте через 7–10 дней.
+B2 | to dispute a charge | оспорить списание | I'd like to dispute a charge on my card. | Я хочу оспорить списание по моей карте.
+B2 | unauthorized transaction | несанкционированная операция | I see an unauthorized transaction. | Я вижу операцию, которую не совершал.
+B2 | to freeze a card | заблокировать карту | I lost my wallet. Can you freeze my card? | Я потерял кошелёк. Можете заблокировать карту?
+B2 | wire transfer | банковский перевод (SWIFT) | A wire transfer takes one to three days. | Банковский перевод занимает от одного до трёх дней.
+B2 | tax return | налоговая декларация | We need to file a tax return by April 15. | Нам нужно подать налоговую декларацию до 15 апреля.
+B2 | to file taxes | подать налоги | Do you file taxes jointly? | Вы подаёте налоги совместно?
+B2 | identity theft | кража личных данных | Never share your SSN to avoid identity theft. | Никогда не сообщайте SSN, чтобы избежать кражи данных.
+B2 | notarized | заверенный нотариусом | The document must be notarized. | Документ должен быть заверен нотариусом.
+B2 | supporting documents | подтверждающие документы | Please bring all supporting documents. | Пожалуйста, принесите все подтверждающие документы.
+B2 | pending | в ожидании, в обработке | The payment is still pending. | Платёж ещё в обработке.
+B2 | to be eligible for | иметь право на | Are we eligible for this program? | Мы имеем право на эту программу?
+B2 | in person | лично | You have to apply in person. | Подать нужно лично.
