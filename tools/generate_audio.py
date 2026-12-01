@@ -43,6 +43,8 @@ def collect(content):
     for w in content["why"]:
         for ex in w["ex"]:
             jobs[ex["audio"]] = (ex["en"], VOICE_MAIN)
+    for m in content.get("motivation", []):  # утренние голосовые бота — от «подруги»
+        jobs[m["audio"]] = (m["en"], VOICE_MAIN)
     return jobs
 
 

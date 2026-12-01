@@ -147,6 +147,15 @@ def parse_why(path):
     return out
 
 
+def parse_motivation(path):
+    """motivation.txt: English | перевод — утренние голосовые для бота."""
+    out = []
+    for no, line in _lines(path):
+        en, ru = _split(line, 2, 2, f"{path.name}:{no}")
+        out.append({"id": f"mot_{len(out) + 1}", "en": en, "ru": ru, "_where": f"{path.name}:{no}"})
+    return out
+
+
 def assign_audio(content):
     """Каждой английской фразе даём id озвучки = имя файла audio/<id>.mp3."""
     for it in content["items"]:
@@ -159,6 +168,8 @@ def assign_audio(content):
     for w in content["why"]:
         for i, ex in enumerate(w["ex"]):
             ex["audio"] = f"{w['id']}_ex{i}"
+    for m in content["motivation"]:
+        m["audio"] = m["id"]
 
 
 def load_sources():
@@ -173,6 +184,7 @@ def load_sources():
         "items": items,
         "dialogues": parse_dialogues(SRC / "dialogues.txt"),
         "why": parse_why(SRC / "why.txt"),
+        "motivation": parse_motivation(SRC / "motivation.txt"),
     }
     assign_audio(content)
     return content
@@ -254,6 +266,14 @@ def validate(content):
             elif len(q["en"].split()) < 3:
                 err(w, f"слишком короткая фраза для сборки: {q['en']}")
 
+    seen_mot = set()
+    for m in content.get("motivation", []):
+        w = m.get("_where", m["id"])
+        need(m, ["en", "ru"], w)
+        if m["en"] in seen_mot:
+            err(w, f"повтор утренней фразы: {m['en']}")
+        seen_mot.add(m["en"])
+
     summary = {}
     for it in content["items"]:
         row = summary.setdefault(it["topic"], {lv: 0 for lv in LEVELS})
@@ -282,7 +302,8 @@ def print_report(errors, summary, content):
         total += n
         print(f"  {topic:<10} " + " ".join(f"{row[lv]:>4}" for lv in LEVELS) + f"  {n:>5}")
     print(f"  Всего единиц: {total}, диалогов: {len(content['dialogues'])}, "
-          f"карточек «Почему так?»: {len(content['why'])}")
+          f"карточек «Почему так?»: {len(content['why'])}, "
+          f"утренних фраз: {len(content.get('motivation', []))}")
     if errors:
         print(f"\nОШИБКИ ({len(errors)}):")
         for e in errors:

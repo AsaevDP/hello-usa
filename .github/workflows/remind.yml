@@ -1,0 +1,43 @@
+# Напоминания в Telegram: 09:00, 13:30, 20:30 по Киеву.
+# GitHub считает время в UTC и не знает про летнее время, поэтому у каждого слота две строки
+# (зимняя и летняя); скрипт сам понимает, какая из них «настоящая» сегодня.
+# Строки печатает:  python bot/remind.py --print-cron
+name: Reminders
+
+on:
+  schedule:
+    - cron: '0 7 * * *'     # утро 09:00 (зима, UTC+2)
+    - cron: '0 6 * * *'     # утро 09:00 (лето, UTC+3)
+    - cron: '30 11 * * *'   # обед 13:30 (зима)
+    - cron: '30 10 * * *'   # обед 13:30 (лето)
+    - cron: '30 18 * * *'   # вечер 20:30 (зима)
+    - cron: '30 17 * * *'   # вечер 20:30 (лето)
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Какое сообщение отправить сейчас'
+        type: choice
+        options: [morning, noon, evening]
+        default: morning
+
+permissions:
+  contents: read
+  actions: write   # для «будильника» ниже
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Send
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_IDS: ${{ secrets.CHAT_IDS }}
+        run: python3 bot/remind.py --schedule "${{ github.event.schedule }}" ${{ inputs.slot && format('--slot {0}', inputs.slot) || '' }}
+      # «Будильник»: GitHub ставит расписание на паузу, если в репозитории 60 дней нет изменений.
+      # Повторное включение сбрасывает этот счётчик — напоминания не уснут.
+      - name: Keep schedule alive
+        if: github.event.schedule == '0 7 * * *' || github.event.schedule == '0 6 * * *'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/remind.yml/enable" || true

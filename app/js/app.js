@@ -12,7 +12,7 @@ import {
 } from './audio.js';
 import { setSfx, sfxBad, sfxDone, sfxOk } from './sfx.js';
 
-const VERSION = '0.2.0';
+const VERSION = '0.3.0';
 const DAILY_GOAL = 20; // XP в день — цель «кольца» на главной
 const tg = window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData ? window.Telegram.WebApp : null;
 const $app = document.getElementById('app');
@@ -776,6 +776,9 @@ function finishReview(R) {
 }
 
 // ------------------------------------------------------------ профиль и настройки
+// ID пользователя Telegram (нужен для напоминаний). Вне Telegram — null.
+const tgUserId = () => (tg && tg.initDataUnsafe && tg.initDataUnsafe.user ? tg.initDataUnsafe.user.id : null);
+
 // Столбики XP за последние 7 дней; линия — цель дня.
 function weekChart() {
   const d0 = today();
@@ -829,6 +832,15 @@ function showProfile() {
       </div>
 
       <div class="card stack">
+        <h3>🔔 Напоминания в Telegram</h3>
+        ${tgUserId() ? `
+        <p class="small muted">Бот пишет в 09:00, 13:30 и 20:30. Чтобы он писал тебе, твой ID должен быть в настройках (см. инструкцию).</p>
+        <div class="kv"><span>Твой Telegram ID</span><b class="sel" id="myid">${tgUserId()}</b></div>
+        <button class="btn ghost" data-act="copyid">Скопировать ID</button>` : `
+        <p class="small muted">Открой приложение через бота в Telegram — здесь появится твой Telegram ID для напоминаний.</p>`}
+      </div>
+
+      <div class="card stack">
         <h3>Сохранение прогресса</h3>
         <p class="small muted">Где хранится: ${where}. Сохраняется автоматически после каждого урока.</p>
         <div class="row"><button class="btn ghost" data-act="export">Экспорт</button><button class="btn ghost" data-act="import">Импорт</button></div>
@@ -842,6 +854,12 @@ function showProfile() {
     ...navActs,
     lv: (el) => { P.level = el.dataset.lv; save(); rebuildCourse(); showProfile(); toast(`Уровень: ${P.level}`); },
     retest: () => startPlacement(),
+    copyid: () => {
+      const id = String(tgUserId());
+      const done = () => toast('ID скопирован');
+      if (navigator.clipboard) navigator.clipboard.writeText(id).then(done, () => toast('Выдели число и скопируй вручную'));
+      else toast('Выдели число и скопируй вручную');
+    },
     autoplay: (el) => { P.settings.autoplay = el.checked; save(); },
     sound: (el) => { P.settings.sound = el.checked; setSfx(el.checked); save(); if (el.checked) sfxOk(); },
     showtr: (el) => { P.settings.showTr = el.checked; save(); },
