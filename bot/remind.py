@@ -137,7 +137,9 @@ def build_messages(slot, content, now_utc):
                      f"Перевод: <tg-spoiler>{esc(mot['ru'])}</tg-spoiler>"},
             {"kind": "voice", "voice": AUDIO / f"{ex['audio']}.mp3",
              "text": f"📌 <b>Слово дня</b> · {word['level']}\n\n"
-                     f"<b>{esc(word['en'])}</b> — {esc(word['ru'])}\n\n"
+                     f"<b>{esc(word['en'])}</b> — {esc(word['ru'])}\n"
+                     + (f"<code>{esc(word['ipa'])}</code>\n" if word.get("ipa") else "") + "\n"
+                     f""
                      f"<i>{esc(ex['en'])}</i>\n<tg-spoiler>{esc(ex['ru'])}</tg-spoiler>",
              "button": True},
         ]

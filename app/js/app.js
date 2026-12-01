@@ -12,7 +12,7 @@ import {
 } from './audio.js';
 import { setSfx, sfxBad, sfxDone, sfxOk } from './sfx.js';
 
-const VERSION = '0.4.0';
+const VERSION = '0.5.0';
 const DAILY_GOAL = 20; // XP в день — цель «кольца» на главной
 const tg = window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData ? window.Telegram.WebApp : null;
 const $app = document.getElementById('app');
@@ -24,9 +24,11 @@ let tab = 'learn';
 let actions = {};    // обработчики кнопок текущего экрана: data-act="имя"
 
 const today = () => dayNumber();
-const TOPIC_ICON = { core: '⭐', smalltalk: '💬', docs: '🏦', housing: '🏠', work: '💼', daily: '🛒', why: '💡', known: '🎁', rescue: '🆘', formulas: '🧩' };
+const TOPIC_ICON = { core: '⭐', smalltalk: '💬', docs: '🏦', housing: '🏠', work: '💼', daily: '🛒', why: '💡', known: '🎁', rescue: '🆘', formulas: '🧩', ipa: '📖' };
 // Блоки «стартового потока»: не меняют баннер уровня на тропе.
-const START_TOPICS = new Set(['core', 'known', 'rescue', 'formulas']);
+const START_TOPICS = new Set(['core', 'known', 'ipa', 'rescue', 'formulas']);
+// Транскрипция под словом (можно выключить в профиле).
+const ipaHtml = (it) => (it.ipa && P.settings.ipa !== false ? `<div class="ipa">${h(it.ipa)}</div>` : '');
 const KIND_ICON = { vocab: '📘', why: '💡', dialogue: '🗣️' };
 const LEVEL_INFO = {
   A1: 'Начальный. Начнём с самых нужных слов и простых фраз.',
@@ -242,6 +244,7 @@ function showPlacementResult(level) {
 
 function fillBlank(q) {
   const t = h(q.prompt);
+  if (q.ipaPrompt) return `<span class="ipa big">${t}</span>`;
   return q.fill ? t.replace('___', '<span class="blank"></span>') : t;
 }
 
@@ -331,7 +334,7 @@ function showHome() {
       <div class="step-label">${h(l.title)}<small>${KIND_NAME[l.kind]}</small></div></div>`;
   }).join('');
 
-  const topicRows = C.topics.map((t) => {
+  const topicRows = C.topics.filter((t) => C.items.some((x) => x.topic === t.id)).map((t) => {
     const ids = C.items.filter((x) => x.topic === t.id);
     const seen = ids.filter((x) => P.srs[x.id]).length;
     const pct = Math.round((seen / ids.length) * 100);
@@ -439,6 +442,7 @@ function showStep(L) {
       <div class="card word-card">
         <span class="chip new">Новое${it.topic === 'core' ? ' · ядро' : ''}</span>
         <div class="en">${h(it.en)}</div>
+        ${ipaHtml(it)}
         <div class="speakers" style="padding:0">${speakBtn({ id: it.audio, text: it.en })}${speakBtn({ id: it.audio, text: it.en }, 'slow', '🐢')}</div>
         <div class="ru" style="margin-top:10px">${h(it.ru)}</div>
         ${it.ex.map((ex) => `<div class="example">${speakBtn({ id: ex.audio, text: ex.en })}<div><p class="en">${h(ex.en)}</p><p class="ru">${h(ex.ru)}</p></div></div>`).join('')}
@@ -507,7 +511,7 @@ function showChoice(L, s, base, advance) {
     <div class="q-title">${h(s.title)}</div>
     ${prompt}
     ${s.hint ? `<div class="hint">${h(s.hint)}</div>` : ''}
-    <div class="options">${s.options.map((o, i) => `<button class="opt" data-act="pick" data-i="${i}">${h(o)}</button>`).join('')}</div>
+    <div class="options">${s.options.map((o, i) => `<button class="opt${s.ipaOptions ? ' ipa-opt' : ''}" data-act="pick" data-i="${i}">${h(o)}</button>`).join('')}</div>
   `, '<p class="muted small" style="text-align:center">Выбери вариант</p>'), {
     ...base,
     pick: (el) => {
@@ -740,6 +744,7 @@ function reviewCardScreen(R) {
     show: () => {
       document.getElementById('flash').innerHTML = `
         <div class="en">${h(it.en)}</div>
+        ${ipaHtml(it)}
         <div class="speakers" style="padding:0">${speakBtn(src)}${speakBtn(src, 'slow', '🐢')}</div>
         <div class="ru">${h(it.ru)}</div>
         <div class="example">${speakBtn({ id: it.ex[0].audio, text: it.ex[0].en })}<div><p class="en">${h(it.ex[0].en)}</p><p class="ru">${h(it.ex[0].ru)}</p></div></div>`;
@@ -828,6 +833,7 @@ function showProfile() {
         <h3>Настройки</h3>
         <label class="switch">Автоматически озвучивать <input type="checkbox" id="autoplay" ${P.settings.autoplay ? 'checked' : ''} data-act="autoplay"></label>
         <label class="switch">Звуки «верно / ошибка» <input type="checkbox" ${P.settings.sound !== false ? 'checked' : ''} data-act="sound"></label>
+        <label class="switch">Показывать транскрипцию <input type="checkbox" ${P.settings.ipa !== false ? 'checked' : ''} data-act="ipa"></label>
         <label class="switch">Сразу показывать перевод в диалогах <input type="checkbox" id="showtr" ${P.settings.showTr ? 'checked' : ''} data-act="showtr"></label>
         <button class="btn ghost" data-act="voice">🔊 Проверить звук</button>
         <p class="small muted">Озвучка: ${mp3Count() ? `${mp3Count()} записей диктора, остальное — голос телефона` : 'голос телефона (записи диктора ещё не добавлены)'}.</p>
@@ -864,6 +870,7 @@ function showProfile() {
     },
     autoplay: (el) => { P.settings.autoplay = el.checked; save(); },
     sound: (el) => { P.settings.sound = el.checked; setSfx(el.checked); save(); if (el.checked) sfxOk(); },
+    ipa: (el) => { P.settings.ipa = el.checked; save(); },
     showtr: (el) => { P.settings.showTr = el.checked; save(); },
     voice: () => play({ id: null, text: 'Hello! Welcome to the United States. How are you doing today?' }),
     export: () => exportProgress(),

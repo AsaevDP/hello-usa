@@ -29,6 +29,7 @@ jobs:
       # Не выкладываем, если сломалась логика или база.
       - name: Tests
         run: |
+          python3 -m pip install --quiet cmudict   # словарь транскрипций для проверки базы
           node --test "tests/*.test.js"
           python3 tools/validate_content.py
           python3 -m unittest discover -s tests -p "test_*.py"

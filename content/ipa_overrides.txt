@@ -1,0 +1,16 @@
+# Ручные транскрипции: слова, которых нет в словаре CMU или которые он читает неверно
+# (аббревиатуры читаются по буквам). Формат: слово | транскрипция без косых черт
+
+id | aɪˈdi
+atm | eɪtiˈɛm
+ssn | ɛsɛsˈɛn
+ac | eɪˈsi
+dmv | diɛmˈvi
+hoa | eɪtʃoʊˈeɪ
+ok | oʊˈkeɪ
+401(k) | fɔr oʊ wʌn ˈkeɪ
+backordered | ˈbækɔrdɚd
+cosigner | ˈkoʊsaɪnɚ
+notarized | ˈnoʊtəraɪzd
+onboarding | ˈɑnbɔrdɪŋ
+renter's | ˈrɛntɚz

@@ -118,9 +118,24 @@ test('Курс: блоки «Ты это уже знаешь», «Как вык�
       const items = lessons.flatMap((l) => l.items || []);
       assert.equal(items.length, content.items.filter((x) => x.topic === t).length, `${lv}/${t}: все слова`);
       assert.ok(lessons.some((l) => l.kind === 'why'), `${lv}/${t}: есть карточка-объяснение`);
-      assert.ok(path.indexOf(lessons[0]) < 10, `${lv}/${t}: блок начинается в первых 10 уроках`);
+      assert.ok(path.indexOf(lessons[0]) < 16, `${lv}/${t}: блок начинается в первых 16 уроках`);
     }
   }
+});
+
+test('Транскрипция: есть у каждого слова, блок «Как читать транскрипцию» в начале пути', () => {
+  for (const it of content.items) assert.match(it.ipa, /^\/.+\/$/, it.id);
+  for (const lv of LV) {
+    const path = buildCourse(content, lv).path;
+    const ipa = path.filter((l) => l.topic === 'ipa');
+    assert.equal(ipa.length, 5, lv);
+    assert.ok(path.indexOf(ipa[0]) < 6, `${lv}: первый урок транскрипции в начале`);
+  }
+  const rand = seededRandom(3);
+  const lesson = buildCourse(content, 'A1').path.find((l) => l.id === 'w_why_ipa_vowels');
+  const steps = lessonSteps(content, lesson, rand);
+  assert.ok(steps.some((s) => s.ipaOptions), 'есть «послушай и выбери транскрипцию»');
+  assert.ok(steps.some((s) => s.ipaPrompt), 'есть «прочитай транскрипцию»');
 });
 
 test('Курс: следующий урок — первый непройденный', () => {

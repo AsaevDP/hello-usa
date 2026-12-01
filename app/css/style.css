@@ -285,3 +285,10 @@ textarea.io { width: 100%; height: 120px; border: 2px solid var(--border-2); bor
 .goal-line { position: absolute; left: 0; right: 0; border-top: 2px dashed var(--orange); opacity: .6; }
 
 .sel { user-select: all; -webkit-user-select: all; font-family: monospace; font-size: 17px; }
+
+/* транскрипция */
+.ipa { font-family: 'Segoe UI', 'Noto Sans', 'Arial Unicode MS', sans-serif; font-weight: 600; color: var(--blue-text); font-size: 18px; letter-spacing: .3px; }
+.ipa.big { font-size: 30px; }
+.word-card .ipa { margin: -2px 0 10px; }
+.flash .ipa { margin-top: -6px; }
+.opt.ipa-opt { font-family: 'Segoe UI', 'Noto Sans', 'Arial Unicode MS', sans-serif; font-size: 20px; text-align: center; }

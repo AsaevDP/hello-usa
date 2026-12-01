@@ -1,7 +1,7 @@
 // Курс по уровню: какие уроки и в каком порядке, и из чего состоит каждый урок.
 import { LEVELS, chunkEven, levelIndex, sample, shuffle } from './util.js';
 import {
-  buildPhrase, choiceEnRu, choiceRuEn, fromWhyQuestion, listenChoice, replyChoice, shadow, typeIn,
+  buildPhrase, choiceEnRu, choiceRuEn, fromWhyQuestion, listenChoice, readIpa, replyChoice, shadow, typeIn,
 } from './exercises.js';
 
 const TOPIC_ORDER = ['smalltalk', 'daily', 'housing', 'docs', 'work'];
@@ -47,7 +47,7 @@ function levelLessons(content, level, topicTitle) {
 }
 
 // Особые блоки: проходят все, независимо от уровня, в начале курса.
-export const SPECIAL_TOPICS = ['known', 'rescue', 'formulas'];
+export const SPECIAL_TOPICS = ['known', 'ipa', 'rescue', 'formulas'];
 
 // Уроки одного особого блока: слова кусками + в конце его карточка-объяснение.
 function specialLessons(content, topic, topicTitle) {
@@ -126,6 +126,9 @@ function vocabSteps(content, lesson, rand) {
   for (const it of sample(items.filter((x) => x.ex[0].en.split(' ').length >= 3), 2, rand)) {
     steps.push(buildPhrase(it.ex[0].en, it.ex[0].ru, rand, it.id));
   }
+  // Чтение транскрипции: одно слово урока (без пробелов — фразы читать по значкам тяжело).
+  const single = items.filter((x) => x.ipa && !/\s/.test(x.en.trim()));
+  if (single.length) steps.push(readIpa(single[Math.floor(rand() * single.length)], pool, rand));
   const dictation = items.find((x) => x.en.split(' ').length >= 2 && x.en.length <= 40) || items[0];
   steps.push(typeIn(dictation));
   const sh = items[Math.floor(rand() * items.length)];

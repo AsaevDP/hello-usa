@@ -25,6 +25,7 @@ TOPICS = [
     {"id": "known", "title": "Ты это уже знаешь", "icon": "gift"},
     {"id": "rescue", "title": "Как выкрутиться", "icon": "sos"},
     {"id": "formulas", "title": "Формулы: говори блоками", "icon": "puzzle"},
+    {"id": "ipa", "title": "Как читать транскрипцию", "icon": "book"},
 ]
 TOPIC_IDS = {t["id"] for t in TOPICS}
 
@@ -144,6 +145,12 @@ def parse_why(path):
                 elif kind == "build":
                     _, sent, ru = _split(rest, 3, 3, w)
                     card["q"].append({"type": "build", "en": sent, "ru": ru})
+                elif kind in ("listen", "read"):
+                    # listen | слово | верная транскрипция | неверные;…  — послушай и выбери транскрипцию
+                    # read   | /транскрипция/ | верное слово | неверные;…  — прочитай и выбери слово
+                    _, prompt, ans, wrong = _split(rest, 4, 4, w)
+                    card["q"].append({"type": kind, "prompt": prompt, "answer": ans,
+                                      "wrong": [x.strip() for x in wrong.split(";") if x.strip()]})
                 else:
                     raise ValueError(f"{w}: неизвестный тип задания '{kind}'")
             else:
@@ -173,6 +180,11 @@ def assign_audio(content):
     for w in content["why"]:
         for i, ex in enumerate(w["ex"]):
             ex["audio"] = f"{w['id']}_ex{i}"
+        for i, q in enumerate(w["q"]):
+            if q["type"] in ("listen", "read"):
+                # озвучиваем само слово: в listen оно в prompt, в read — правильный ответ
+                q["audio"] = f"{w['id']}_q{i}"
+                q["say"] = q["prompt"] if q["type"] == "listen" else q["answer"]
     for m in content["motivation"]:
         m["audio"] = m["id"]
 
@@ -180,7 +192,7 @@ def assign_audio(content):
 def load_sources():
     items = parse_core(SRC / "core.txt")
     for t in TOPICS:
-        if t["id"] != "core":
+        if t["id"] not in ("core", "ipa"):  # у блока «транскрипция» только карточки, без словаря
             items += parse_vocab(SRC / f"vocab_{t['id']}.txt", t["id"])
     content = {
         "version": 1,
@@ -192,6 +204,9 @@ def load_sources():
         "motivation": parse_motivation(SRC / "motivation.txt"),
     }
     assign_audio(content)
+    # Американская транскрипция к каждому слову/фразе (словарь CMU + ручные дополнения).
+    from transcribe import add_ipa
+    content["_ipa_missing"] = add_ipa(content)
     return content
 
 
@@ -226,6 +241,8 @@ def validate(content):
         seen_en[key] = w
         if not it["ex"]:
             err(w, "нет примера")
+        if "ipa" in it and not it["ipa"]:
+            err(w, "нет транскрипции (добавь слово в content/ipa_overrides.txt)")
         for ex in it["ex"]:
             need(ex, ["en", "ru"], w)
 
@@ -270,8 +287,16 @@ def validate(content):
                     err(w, f"нет неверных вариантов: {q['prompt']}")
                 if q["answer"] in q["wrong"]:
                     err(w, f"правильный ответ среди неверных: {q['prompt']}")
+            elif q["type"] in ("listen", "read"):
+                if not q["wrong"]:
+                    err(w, f"нет неверных вариантов: {q['prompt']}")
+                if q["answer"] in q["wrong"]:
+                    err(w, f"правильный ответ среди неверных: {q['prompt']}")
             elif len(q["en"].split()) < 3:
                 err(w, f"слишком короткая фраза для сборки: {q['en']}")
+
+    for word in content.get("_ipa_missing", []):
+        err("транскрипция", f"слова «{word}» нет в словаре — добавь его в content/ipa_overrides.txt")
 
     seen_mot = set()
     for m in content.get("motivation", []):

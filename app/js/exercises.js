@@ -78,9 +78,31 @@ export function shadow(src, ru) {
   return { type: 'shadow', title: 'Повтори вслух', audio: textOf(src), en: src.en, ru };
 }
 
+// «Прочитай транскрипцию»: видишь /ˈwɔtɚ/ — выбираешь слово.
+export function readIpa(item, pool, rand = Math.random) {
+  const words = pool.filter((x) => x.ipa && !/\s/.test(x.en.trim()));
+  return {
+    type: 'choice', key: item.id, title: 'Прочитай транскрипцию', prompt: item.ipa, ipaPrompt: true,
+    options: shuffle([item.en, ...distractors(item, words, 'en', 3, rand)], rand),
+    answer: item.en, answerAudio: textOf(item),
+  };
+}
+
 // Задание из карточки «Почему так?».
 export function fromWhyQuestion(q, rand = Math.random) {
   if (q.type === 'build') return buildPhrase(q.en, q.ru, rand);
+  if (q.type === 'listen') {
+    return {
+      type: 'listen', title: 'Послушай и выбери транскрипцию', audio: { id: q.audio, text: q.say },
+      options: shuffle([q.answer, ...q.wrong], rand), answer: q.answer, ipaOptions: true,
+    };
+  }
+  if (q.type === 'read') {
+    return {
+      type: 'choice', title: 'Прочитай транскрипцию', prompt: q.prompt, ipaPrompt: true,
+      options: shuffle([q.answer, ...q.wrong], rand), answer: q.answer, answerAudio: { id: q.audio, text: q.say },
+    };
+  }
   return {
     type: 'choice', title: 'Выбери вариант', prompt: q.prompt, hint: q.ru,
     options: shuffle([q.answer, ...q.wrong], rand), answer: q.answer, fill: true,
