@@ -319,3 +319,45 @@ q: choose | The form must be ___ by Friday. | signed | sign;signing | Бланк
 q: choose | Rent ___ due on the first. | is | does;has | Аренду нужно платить первого числа.
 q: choose | My application was ___. | approved | approve;approving | Моё заявление одобрили.
 q: build | Smoking is not allowed here | Здесь не курят (запрещено)
+
+# ---------- Карточки особых блоков (4-е поле заголовка — тема блока) ----------
+
+== false_friends | A1 | Ложные друзья переводчика | known
+key: похоже на русское — не значит то же самое
+text: Многие английские слова похожи на русские и значат то же: doctor, problem, taxi. Это бесплатный словарь. Но есть «ложные друзья»: звучат знакомо, а значат другое. Их лучше выучить сразу, чтобы не попасть в смешную ситуацию.
+text: Самые коварные: magazine — журнал (а магазин — store), family — семья (а фамилия — last name), accurate — точный (а аккуратный — neat), artist — художник (а артист — actor или performer), cabinet — шкафчик (а кабинет — office).
+text: И американские особенности: football — американский футбол, а обычный футбол — soccer. Metro говорят редко, чаще subway.
+ex: I bought a magazine at the store. | Я купил журнал в магазине
+ex: My family is here, but my last name is hard to say. | Семья тут, но фамилию трудно произнести
+ex: The kitchen cabinet is broken. | Кухонный шкафчик сломан
+q: choose | I need to buy milk at the ___. | store | magazine;cabinet | Мне нужно купить молоко в магазине.
+q: choose | What's your ___? — Ivanova. | last name | family;familia | Какая у вас фамилия? — Иванова.
+q: choose | He's a great ___. His paintings are amazing. | artist | actor;painter-artist | Он отличный художник. Его картины потрясающие.
+q: choose | Americans call football ___. | soccer | football;rugby | Американцы называют футбол «soccer».
+q: build | My family lives in Chicago | Моя семья живёт в Чикаго
+
+== rescue_strategy | A2 | Не знаешь слова? Опиши его! | rescue
+key: нет слова — не молчи, опиши: it's like a… / the thing you use to…
+text: Носители сами постоянно забывают слова и выкручиваются описанием. Если не знаешь, как сказать «штопор», скажи: the thing you use to open wine. Тебя поймут и, скорее всего, подскажут нужное слово. Так ты его и запомнишь.
+text: Три волшебных начала: It's like a… (это как…), It's a kind of… (это такой вид…), It's the thing you use to… (это штука, которой…). Если не понял собеседника — переспроси: Do you mean…? или Did you say…? Это нормально, американцы ценят, когда стараются.
+ex: It's the thing you use to open wine. | Штопор
+ex: It's a kind of big store for everything. | Гипермаркет
+ex: Do you mean the blue form? | Уточнить, правильно ли понял
+q: choose | I don't know the word, but it's the thing you use ___ cut paper. | to | for;at | Не знаю, как называется, но этим режут бумагу.
+q: choose | It's ___ a small car, but for kids. | like | as;same | Это как маленькая машина, но для детей.
+q: choose | Did you say fifteen ___ fifty? | or | and;but | Вы сказали пятнадцать или пятьдесят?
+q: build | It's a kind of soup | Это такой суп
+q: build | Do you mean the other one | Вы имеете в виду другой?
+
+== formulas_how | A1 | Говори блоками, как носитель | formulas
+key: формула + любое слово = готовая фраза
+text: Носители не собирают фразы по словам и правилам. Они достают готовые блоки и подставляют нужное: Can I have… + water / the check / a receipt. Выучил одну формулу — получил сотню фраз.
+text: Как тренироваться: возьми формулу и придумай 5 своих продолжений про свою жизнь. I need to… go to the bank, call my mom, buy a car. Говори вслух. Через неделю формула будет вылетать сама.
+ex: Can I have the check, please? | Можно мне счёт?
+ex: I'm looking for a two-bedroom apartment. | Я ищу квартиру с двумя спальнями
+ex: Is there a bank near here? | Здесь рядом есть банк?
+q: choose | ___ I have a glass of water? | Can | Do;Am | Можно мне стакан воды?
+q: choose | I'm looking ___ a job. | for | at;to | Я ищу работу.
+q: choose | Is there a pharmacy ___ here? | near | next;around of | Здесь рядом есть аптека?
+q: choose | Do you mind if I ___ here? | sit | sitting;to sit | Не против, если я здесь сяду?
+q: build | I need to go to the bank | Мне нужно в банк

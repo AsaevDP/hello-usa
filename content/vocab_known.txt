@@ -1,0 +1,34 @@
+# «Ты это уже знаешь»: слова, похожие на русские. Бесплатный словарь с первого дня.
+# Обрати внимание на американское произношение и ударение: оно часто другое.
+# Формат: уровень | английское | перевод | пример | перевод примера
+
+A1 | problem | проблема | No problem! | Без проблем!
+A1 | dentist | дантист, стоматолог | I need to see a dentist. | Мне нужно к стоматологу.
+A1 | computer | компьютер | My computer is very slow. | Мой компьютер очень медленный.
+A1 | taxi | такси | Let's take a taxi. | Давай возьмём такси.
+A1 | internet | интернет | Is there internet in the apartment? | В квартире есть интернет?
+A1 | hotel | отель, гостиница | Our hotel is near the airport. | Наш отель рядом с аэропортом.
+A1 | restaurant | ресторан | This restaurant is really good. | Этот ресторан очень хороший.
+A1 | coffee | кофе | I need a coffee. | Мне нужен кофе.
+A1 | pizza | пицца | Let's order a pizza tonight. | Давай закажем пиццу сегодня вечером.
+A1 | music | музыка | I love this music! | Обожаю эту музыку!
+A1 | video | видео | Send me the video. | Скинь мне видео.
+A1 | photo | фото | Can you take a photo of us? | Можете нас сфотографировать?
+A1 | police | полиция | Call the police! | Вызовите полицию!
+A1 | hospital | больница, госпиталь | Where is the nearest hospital? | Где ближайшая больница?
+A1 | idea | идея | That's a great idea! | Это отличная идея!
+A1 | minute | минута | Give me a minute. | Дай мне минутку.
+A1 | plan | план | What's the plan for today? | Какой план на сегодня?
+A1 | program | программа | It's a free program. | Это бесплатная программа.
+A1 | normal | нормальный, обычный | Is it normal here? | Здесь это нормально?
+A1 | popular | популярный | This is a very popular place. | Это очень популярное место.
+A1 | sandwich | сэндвич, бутерброд | I'll have a chicken sandwich. | Мне сэндвич с курицей.
+A1 | banana | банан | Bananas are cheap here. | Бананы тут дешёвые.
+A1 | tomato | помидор, томат | Can I get it with no tomato? | Можно без помидора?
+A1 | chocolate | шоколад | I love dark chocolate. | Обожаю тёмный шоколад.
+A1 | menu | меню | Can I see the menu, please? | Можно посмотреть меню?
+A1 | park | парк; парковаться | Let's go to the park. | Пойдём в парк.
+A1 | garage | гараж | The car is in the garage. | Машина в гараже.
+A1 | professional | профессиональный, профессионал | She's a real professional. | Она настоящий профессионал.
+A1 | soccer | футбол (в США) | Do you watch soccer? | Ты смотришь футбол?
+A1 | subway | метро (в США) | Take the subway downtown. | Поезжай на метро в центр.

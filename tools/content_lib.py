@@ -21,6 +21,10 @@ TOPICS = [
     {"id": "housing", "title": "Аренда жилья", "icon": "home"},
     {"id": "work", "title": "Работа и собеседования", "icon": "work"},
     {"id": "daily", "title": "Быт и магазины", "icon": "cart"},
+    # Особые блоки: идут в начале курса у всех, вперемешку с ядром.
+    {"id": "known", "title": "Ты это уже знаешь", "icon": "gift"},
+    {"id": "rescue", "title": "Как выкрутиться", "icon": "sos"},
+    {"id": "formulas", "title": "Формулы: говори блоками", "icon": "puzzle"},
 ]
 TOPIC_IDS = {t["id"] for t in TOPICS}
 
@@ -58,13 +62,13 @@ def parse_core(path):
 
 
 def parse_vocab(path, topic):
-    """vocab_<тема>.txt: уровень | en | ru | пример | перевод примера"""
+    """vocab_<тема>.txt: уровень | en | ru | пример | перевод примера [| пример 2 | перевод 2]"""
     items = []
     for no, line in _lines(path):
-        level, en, ru, e1, r1 = _split(line, 5, 5, f"{path.name}:{no}")
+        level, en, ru, e1, r1, e2, r2 = _split(line, 5, 7, f"{path.name}:{no}")
+        ex = [{"en": e1, "ru": r1}] + ([{"en": e2, "ru": r2}] if e2 else [])
         items.append({"id": f"{topic}_{slug(en)}", "topic": topic, "level": level,
-                      "en": en, "ru": ru, "ex": [{"en": e1, "ru": r1}],
-                      "_where": f"{path.name}:{no}"})
+                      "en": en, "ru": ru, "ex": ex, "_where": f"{path.name}:{no}"})
     return items
 
 
@@ -115,8 +119,9 @@ def parse_why(path):
     out = []
     for b in _blocks(path):
         where = f"{path.name}:{b['no']}"
-        wid, level, title = _split(b["head"], 3, 3, where)
-        card = {"id": "why_" + wid, "level": level, "title": title, "key": "",
+        # 4-е поле (необязательно) — тема особого блока, иначе обычная «Почему так?» (why).
+        wid, level, title, topic = _split(b["head"], 3, 4, where)
+        card = {"id": "why_" + wid, "level": level, "title": title, "topic": topic or "why", "key": "",
                 "text": [], "ex": [], "q": [], "_where": where}
         for no, line in b["body"]:
             w = f"{path.name}:{no}"
@@ -246,6 +251,8 @@ def validate(content):
         need(c, ["title", "key", "level"], w)
         if c["level"] not in LEVELS:
             err(w, f"неизвестный уровень '{c['level']}'")
+        if c.get("topic", "why") not in TOPIC_IDS | {"why"}:
+            err(w, f"неизвестная тема карточки '{c.get('topic')}'")
         if c["id"] in wids:
             err(w, f"повтор id '{c['id']}'")
         wids.add(c["id"])

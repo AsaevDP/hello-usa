@@ -1,0 +1,28 @@
+# «Как выкрутиться»: что сказать, когда не понял, забыл слово или нужно время подумать.
+# Главный приём полиглотов — не молчать, а выкручиваться.
+# Формат: уровень | английское | перевод | пример | перевод примера
+
+A1 | Sorry, I don't understand. | Извините, я не понимаю. | Sorry, I don't understand. Can you help me? | Извините, я не понимаю. Можете помочь?
+A1 | Can you repeat that, please? | Можете повторить, пожалуйста? | Sorry, can you repeat that, please? | Простите, можете повторить, пожалуйста?
+A1 | Slowly, please. | Медленнее, пожалуйста. | Slowly, please. I'm still learning. | Медленнее, пожалуйста. Я ещё учусь.
+A1 | Can you write it down? | Можете записать? | Can you write it down for me? | Можете записать это для меня?
+A1 | Can you spell that? | Можете продиктовать по буквам? | Can you spell your last name? | Можете продиктовать фамилию по буквам?
+A1 | Just a second. | Секунду. | Just a second, I'm looking for my card. | Секунду, ищу карту.
+A1 | Sorry, my English isn't very good. | Простите, мой английский не очень хороший. | Sorry, my English isn't very good yet. | Простите, мой английский пока не очень хороший.
+A1 | What's this called in English? | Как это называется по-английски? | Excuse me, what's this called in English? | Извините, как это называется по-английски?
+A1 | Yes, exactly! | Да, точно! | You mean the bank on Main Street? — Yes, exactly! | Вы про банк на Мейн-стрит? — Да, точно!
+A1 | No, I mean… | Нет, я имею в виду… | No, I mean the other one. | Нет, я имею в виду другой.
+A2 | Let me think. | Дай подумать. | Hmm, let me think. | Хм, дай подумать.
+A2 | How can I put it… | Как бы это сказать… | How can I put it… it's a little complicated. | Как бы это сказать… это немного сложно.
+A2 | It's like a… | Это как… | It's like a small car, but for kids. | Это как маленькая машина, но для детей.
+A2 | It's a kind of… | Это такой вид… | It's a kind of soup from Ukraine. | Это такой суп из Украины.
+A2 | It's the thing you use to… | Это штука, которой… | It's the thing you use to open wine. | Это штука, которой открывают вино.
+A2 | I don't know the word, but… | Не знаю, как это называется, но… | I don't know the word, but it's for cleaning floors. | Не знаю, как это называется, но это для мытья полов.
+A2 | Do you mean…? | Вы имеете в виду…? | Do you mean the blue form? | Вы имеете в виду синий бланк?
+A2 | So you're saying… | То есть вы говорите, что… | So you're saying I need two IDs? | То есть мне нужны два документа?
+A2 | Did you say fifteen or fifty? | Вы сказали пятнадцать или пятьдесят? | Sorry, did you say fifteen or fifty dollars? | Простите, вы сказали пятнадцать или пятьдесят долларов?
+A2 | Can you show me? | Можете показать? | I'm not sure where that is. Can you show me? | Не уверен, где это. Можете показать?
+A2 | Sorry, I'm still learning English. | Простите, я ещё учу английский. | Sorry, I'm still learning English. Thanks for your patience! | Простите, я ещё учу английский. Спасибо за терпение!
+A2 | Never mind. | Неважно, забудьте. | Never mind, I found it. | Неважно, я нашёл.
+A2 | Got it. | Понял. | Got it, thank you! | Понял, спасибо!
+A2 | Let me check. | Сейчас проверю. | Let me check my calendar. | Сейчас проверю календарь.

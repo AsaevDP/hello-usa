@@ -16,7 +16,7 @@ function levelLessons(content, level, topicTitle) {
   for (const t of TOPIC_ORDER) {
     chunks[t] = chunkEven(content.items.filter((x) => x.topic === t && x.level === level), LESSON_SIZE);
   }
-  const whys = content.why.filter((w) => w.level === level);
+  const whys = content.why.filter((w) => w.level === level && (w.topic || 'why') === 'why');
   const rounds = Math.max(...Object.values(chunks).map((c) => c.length));
   let w = 0;
   for (let r = 0; r < rounds; r++) {
@@ -46,9 +46,26 @@ function levelLessons(content, level, topicTitle) {
   return out;
 }
 
+// Особые блоки: проходят все, независимо от уровня, в начале курса.
+export const SPECIAL_TOPICS = ['known', 'rescue', 'formulas'];
+
+// Уроки одного особого блока: слова кусками + в конце его карточка-объяснение.
+function specialLessons(content, topic, topicTitle) {
+  const items = content.items.filter((x) => x.topic === topic);
+  const out = chunkEven(items, LESSON_SIZE).map((c, i) => ({
+    id: `v_${topic}_${i + 1}`, kind: 'vocab', topic, level: c[0].level,
+    title: `${topicTitle[topic]} · ${i + 1}`, items: c.map((x) => x.id),
+  }));
+  for (const w of content.why.filter((x) => x.topic === topic)) {
+    out.push({ id: `w_${w.id}`, kind: 'why', topic, level: w.level, title: w.title, why: w.id });
+  }
+  return out;
+}
+
 // path — основной путь от уровня пользователя до B2.
 // base — уроки ниже уровня (можно пройти по желанию).
-// Ядро из 100 слов входит в путь у всех: его уроки чередуются с первыми уроками.
+// Ядро из 100 слов и особые блоки входят в путь у всех: они идут «стартовым потоком»
+// вперемешку с первыми уроками уровня.
 export function buildCourse(content, level) {
   const topicTitle = Object.fromEntries(content.topics.map((t) => [t.id, t.title]));
   const start = levelIndex(level);
@@ -56,13 +73,24 @@ export function buildCourse(content, level) {
     id: `v_core_${i + 1}`, kind: 'vocab', topic: 'core', level: 'A1',
     title: `Ядро · ${i + 1}`, items: c.map((x) => x.id),
   }));
+  const specials = SPECIAL_TOPICS.map((t) => specialLessons(content, t, topicTitle)).filter((x) => x.length);
+  // Стартовый поток: особый блок → ядро → следующий особый блок → ядро …
+  const stream = [];
+  let k = 0;
+  while (core.length || specials.some((s) => s.length)) {
+    for (let tries = 0; tries < specials.length; tries++) {
+      const s = specials[k++ % specials.length];
+      if (s.length) { stream.push(s.shift()); break; }
+    }
+    if (core.length) stream.push(core.shift());
+  }
   const base = [];
   for (let i = 0; i < start; i++) base.push(...levelLessons(content, LEVELS[i], topicTitle));
   const main = [];
   for (let i = start; i < LEVELS.length; i++) main.push(...levelLessons(content, LEVELS[i], topicTitle));
   const path = [];
-  while (core.length || main.length) {
-    if (core.length) path.push(core.shift());
+  while (stream.length || main.length) {
+    if (stream.length) path.push(stream.shift());
     if (main.length) path.push(main.shift());
   }
   return { path, base };

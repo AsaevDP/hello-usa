@@ -110,6 +110,19 @@ test('Курс: ядро из 100 слов есть в пути у любого 
   }
 });
 
+test('Курс: блоки «Ты это уже знаешь», «Как выкрутиться», «Формулы» есть в начале пути у любого уровня', () => {
+  for (const lv of LV) {
+    const path = buildCourse(content, lv).path;
+    for (const t of ['known', 'rescue', 'formulas']) {
+      const lessons = path.filter((l) => l.topic === t);
+      const items = lessons.flatMap((l) => l.items || []);
+      assert.equal(items.length, content.items.filter((x) => x.topic === t).length, `${lv}/${t}: все слова`);
+      assert.ok(lessons.some((l) => l.kind === 'why'), `${lv}/${t}: есть карточка-объяснение`);
+      assert.ok(path.indexOf(lessons[0]) < 10, `${lv}/${t}: блок начинается в первых 10 уроках`);
+    }
+  }
+});
+
 test('Курс: следующий урок — первый непройденный', () => {
   const c = buildCourse(content, 'A2');
   const done = { [c.path[0].id]: 1 };

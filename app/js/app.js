@@ -12,7 +12,7 @@ import {
 } from './audio.js';
 import { setSfx, sfxBad, sfxDone, sfxOk } from './sfx.js';
 
-const VERSION = '0.3.1';
+const VERSION = '0.4.0';
 const DAILY_GOAL = 20; // XP в день — цель «кольца» на главной
 const tg = window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData ? window.Telegram.WebApp : null;
 const $app = document.getElementById('app');
@@ -24,7 +24,9 @@ let tab = 'learn';
 let actions = {};    // обработчики кнопок текущего экрана: data-act="имя"
 
 const today = () => dayNumber();
-const TOPIC_ICON = { core: '⭐', smalltalk: '💬', docs: '🏦', housing: '🏠', work: '💼', daily: '🛒', why: '💡' };
+const TOPIC_ICON = { core: '⭐', smalltalk: '💬', docs: '🏦', housing: '🏠', work: '💼', daily: '🛒', why: '💡', known: '🎁', rescue: '🆘', formulas: '🧩' };
+// Блоки «стартового потока»: не меняют баннер уровня на тропе.
+const START_TOPICS = new Set(['core', 'known', 'rescue', 'formulas']);
 const KIND_ICON = { vocab: '📘', why: '💡', dialogue: '🗣️' };
 const LEVEL_INFO = {
   A1: 'Начальный. Начнём с самых нужных слов и простых фраз.',
@@ -314,7 +316,7 @@ function showHome() {
     const i = from + k;
     let head = '';
     // Баннер раздела: меняется вместе с уровнем (ядро идёт внутри первого раздела).
-    const lv = l.topic === 'core' ? unit || P.level : l.level;
+    const lv = START_TOPICS.has(l.topic) ? unit || P.level : l.level;
     if (lv !== unit) {
       unit = lv;
       head = `<div class="unit lv-${lv}"><div><small>Уровень ${lv}</small><b>${h(UNIT_TITLE[lv])}</b></div><span>${{ A1: '🌱', A2: '🌿', B1: '🌳', B2: '🏆' }[lv]}</span></div>`;

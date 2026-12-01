@@ -1,0 +1,27 @@
+# «Формулы»: готовые блоки, в которые подставляешь любые слова. Десяток формул = сотни фраз.
+# Формат: уровень | формула | перевод | пример 1 | перевод 1 | пример 2 | перевод 2
+
+A1 | I'd like to… | Я бы хотел… | I'd like to open an account. | Я бы хотел открыть счёт. | I'd like to try this on. | Я бы хотел это примерить.
+A1 | Can I have…? | Можно мне…? | Can I have some water, please? | Можно мне воды, пожалуйста? | Can I have the receipt? | Можно мне чек?
+A1 | Could you…? | Не могли бы вы…? | Could you help me? | Не могли бы вы мне помочь? | Could you call me back? | Не могли бы вы мне перезвонить?
+A1 | Do you have…? | У вас есть…? | Do you have this in blue? | У вас есть это в синем? | Do you have a minute? | У тебя есть минутка?
+A1 | Is there a… near here? | Здесь рядом есть…? | Is there a pharmacy near here? | Здесь рядом есть аптека? | Is there a gas station near here? | Здесь рядом есть заправка?
+A1 | Where can I…? | Где я могу…? | Where can I buy a SIM card? | Где я могу купить сим-карту? | Where can I park? | Где я могу припарковаться?
+A1 | How much does … cost? | Сколько стоит…? | How much does this jacket cost? | Сколько стоит эта куртка? | How much does a taxi to the airport cost? | Сколько стоит такси до аэропорта?
+A1 | I'm looking for… | Я ищу… | I'm looking for a job. | Я ищу работу. | I'm looking for the restroom. | Я ищу туалет.
+A1 | I need to… | Мне нужно… | I need to go to the bank. | Мне нужно в банк. | I need to call my landlord. | Мне нужно позвонить арендодателю.
+A1 | Let's… | Давай… | Let's go! | Пошли! | Let's get some lunch. | Давай пообедаем.
+A2 | I have to… | Я должен… | I have to work tomorrow. | Мне завтра на работу. | I have to pay the rent today. | Мне сегодня надо заплатить аренду.
+A2 | Do you mind if I…? | Вы не против, если я…? | Do you mind if I sit here? | Не против, если я тут сяду? | Do you mind if I open the window? | Не против, если я открою окно?
+A2 | What time does … open? | Во сколько открывается…? | What time does the bank open? | Во сколько открывается банк? | What time does the store close? | Во сколько закрывается магазин?
+A2 | How long does it take to…? | Сколько времени занимает…? | How long does it take to get there? | Сколько туда добираться? | How long does it take to get a license? | Сколько времени уходит на получение прав?
+A2 | Is it OK if…? | Ничего, если…? | Is it OK if I pay by card? | Ничего, если я заплачу картой? | Is it OK if we come a little late? | Ничего, если мы немного опоздаем?
+A2 | Thank you for… | Спасибо за… | Thank you for your help. | Спасибо за помощь. | Thank you for waiting. | Спасибо, что подождали.
+A2 | What do you think about…? | Что ты думаешь о…? | What do you think about this apartment? | Что думаешь об этой квартире? | What do you think about Texas? | Что думаешь о Техасе?
+A2 | I'm trying to… | Я пытаюсь… | I'm trying to find my phone. | Я пытаюсь найти свой телефон. | I'm trying to learn English. | Я пытаюсь выучить английский.
+B1 | I was wondering if… | Я хотел спросить, не… (очень вежливо) | I was wondering if you have any openings. | Я хотел спросить, нет ли у вас вакансий. | I was wondering if we could meet tomorrow. | Я хотел спросить, не встретиться ли нам завтра.
+B1 | Would you mind…ing? | Не могли бы вы… (очень вежливо) | Would you mind waiting a minute? | Не могли бы вы минутку подождать? | Would you mind closing the door? | Не могли бы вы закрыть дверь?
+B1 | I'm not sure if… | Я не уверен, что… / ли… | I'm not sure if the store is open. | Не уверен, открыт ли магазин. | I'm not sure if I understood you. | Не уверен, что правильно вас понял.
+B1 | It depends on… | Это зависит от… | It depends on the price. | Это зависит от цены. | It depends on the weather. | Это зависит от погоды.
+B1 | Have you ever…? | Ты когда-нибудь…? | Have you ever been to New York? | Ты когда-нибудь был в Нью-Йорке? | Have you ever tried real barbecue? | Ты когда-нибудь пробовал настоящее барбекю?
+B1 | The problem is… | Проблема в том, что… | The problem is the rent is too high. | Проблема в том, что аренда слишком высокая. | The problem is I don't have a credit history. | Проблема в том, что у меня нет кредитной истории.
