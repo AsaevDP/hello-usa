@@ -1,5 +1,7 @@
 # Автовыкладка: после каждого git push в main папка app/ публикуется на GitHub Pages.
 # Ничего запускать вручную не нужно. Ход выкладки виден во вкладке Actions репозитория.
+# Два этапа (проверка+сборка → выкладка), как в официальном шаблоне GitHub:
+# так выкладка надёжно находит собранный архив.
 name: Deploy to GitHub Pages
 
 on:
@@ -14,14 +16,11 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -37,5 +36,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: app
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v5
