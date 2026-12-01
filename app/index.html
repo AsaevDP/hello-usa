@@ -12,6 +12,22 @@
   <link rel="stylesheet" href="css/style.css">
   <!-- Мост к Telegram: тема, кнопка «Назад», вибро-отклик, облачное хранилище. В обычном браузере просто ничего не делает. -->
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <!-- Самообновление: если на сервере уже новая версия, а телефон открыл старую из кэша,
+       перезагружаемся по новому адресу (?v=...). Данные Telegram (#...) сохраняются. -->
+  <script>
+    (function () {
+      var BUILD = '__BUILD__'; // подставляется при выкладке; локально проверка выключена
+      if (BUILD.indexOf('__') === 0) return;
+      fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) {
+          if (!j || !j.build || j.build === BUILD) return;
+          if (location.search.indexOf('v=' + j.build) !== -1) return; // уже пробовали — не зацикливаемся
+          location.replace(location.pathname + '?v=' + j.build + location.hash);
+        })
+        .catch(function () {});
+    })();
+  </script>
 </head>
 <body>
   <div id="app"><div class="loading"><div class="logo-big">🗽</div><p>Hello USA</p></div></div>

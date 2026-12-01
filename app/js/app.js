@@ -12,7 +12,7 @@ import {
 } from './audio.js';
 import { setSfx, sfxBad, sfxDone, sfxOk } from './sfx.js';
 
-const VERSION = '0.3.0';
+const VERSION = '0.3.1';
 const DAILY_GOAL = 20; // XP в день — цель «кольца» на главной
 const tg = window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData ? window.Telegram.WebApp : null;
 const $app = document.getElementById('app');
